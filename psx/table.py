@@ -115,7 +115,7 @@ def card_records(dat):
     English name and the description. -> [(card, header, name, ability, description)]"""
     parts = split3_checked(dat.orig[3]); out = []
     for k in range(0, len(parts), 2):
-        p = parts[k]; q = lh5.decompress(p) if p[:1] == b'\x08' else p
+        p = parts[k]; q = lh5.unpack(p)
         h = [struct.unpack_from('<H', q, i)[0] for i in range(0, 0x2A, 2)]
 
         def cs(o): return q[o:q.index(0, o)]
@@ -125,8 +125,7 @@ def card_records(dat):
 
 
 def _decoded(dat, e):
-    b = dat.orig[e]
-    return lh5.decompress(b) if b[:1] == b'\x08' else b
+    return lh5.unpack(dat.orig[e])
 
 
 def _parts(dat, e):

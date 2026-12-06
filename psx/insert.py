@@ -32,8 +32,7 @@ class Insert:
     def E(self, id_, m): self.errs.append(f'{id_}: {m}')
 
     def decoded(self, e):
-        raw = self.b.dat.orig[e]
-        return lh5.decompress(raw) if raw[:1] == b'\x08' else raw
+        return lh5.unpack(self.b.dat.orig[e])
 
     # ---------------------------------------------------------------- row -> English bytes
     def english(self, id_):

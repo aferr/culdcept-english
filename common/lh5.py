@@ -118,6 +118,11 @@ def decompress(d):
     return bytes(out[:size])
 
 
+def unpack(blob):
+    """content of a blob that is lh5 (type 08) or stored raw"""
+    return decompress(blob) if blob[:1] == b'\x08' else bytes(blob)
+
+
 # ---------------------------------------------------------------------------------------------- encoder
 
 
