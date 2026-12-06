@@ -35,7 +35,7 @@ over the 25 CSVs (decoded from cp932).
 
 ## Requirements
 
-Python 3.9 or later and numpy. Free disk: about 1 GB (Saturn) or 2 GB (PlayStation). About 2 GB RAM.
+Python 3.10 or later and numpy. Free disk: about 1 GB (Saturn) or 2 GB (PlayStation). About 2 GB RAM.
 
     python3 -m venv venv
     venv/bin/pip install -r requirements.txt
