@@ -68,6 +68,8 @@ If the output differs, check the two input hashes first.
   as references into your CSVs (`{file:row:start:length}`, see `common/pctext.py`), so the repository holds
   only our edits. Japanese strings are identified by offset and hash, never stored.
 - `dev/recipe.py`: helper to write such references.
+- `tests/`: unit tests (synthetic data) and input tests (hash and text fit, skipped without your files); see
+  `CONTRIBUTING.md`.
 - `docs/`: format notes and addresses.
 
 ## Known limitations

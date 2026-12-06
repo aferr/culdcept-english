@@ -1,0 +1,4 @@
+- [ ] `python -m pytest tests` passes (with the inputs set, if the change touches the build)
+- [ ] The build hashes are unchanged, or the change is meant to alter output and the README hashes are updated
+- [ ] Visible text changes pass the fit check and come with an emulator screenshot
+- [ ] No game data (Japanese text, PC CSV text, images, disc data, savestates, BIOS) is included
