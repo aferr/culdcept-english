@@ -99,4 +99,4 @@ or any image built from them.
 ## Credits
 
 English text: Culdcept The First (Windows), read from your install. Saturn and PlayStation patching,
-PlayStation-only translations, image and manual re-lettering: the Culdcept English patch contributors.
+PlayStation-only translations, image and manual re-lettering: Andrew Ferraiuolo.

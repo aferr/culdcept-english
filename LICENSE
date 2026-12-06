@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 the Culdcept English patch contributors
+Copyright (c) 2026 Andrew Ferraiuolo
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -23,7 +23,7 @@ SOFTWARE.
 ---
 
 Scope: this license covers the source code, documentation and patch data in
-this repository (including the image delta files), which are the work of the
-contributors. It does not cover the games, their data, or any disc image or
+this repository (including the image delta files), which are the work of
+the author. It does not cover the games, their data, or any disc image or
 other output produced by running this software on your own copies of the
 games. Those remain the property of their respective owners.

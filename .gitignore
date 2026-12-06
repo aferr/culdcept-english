@@ -9,6 +9,13 @@ inputs/
 *.cue
 *.iso
 *.chd
+*.img
+*.ccd
+*.sub
+*.xdelta
+*.zip
+*.7z
+*.state
 *.csv
 .DS_Store
 dist/
