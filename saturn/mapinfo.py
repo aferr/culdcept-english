@@ -9,7 +9,7 @@ def rebuild_all(parts, R, log=print):
     n = 0
     for k in range(0, len(parts), 2):
         p = parts[k]
-        no, do = struct.unpack('>II', p[:8])
+        no = struct.unpack('>I', p[:4])[0]
         if no != 0x18: continue
         name = p[no:p.index(b'\0', no)]
         if name not in pairs: log('mapinfo: no row for', name.decode('cp932', 'replace')); continue

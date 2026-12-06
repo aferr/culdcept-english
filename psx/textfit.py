@@ -1,14 +1,11 @@
 """English byte-string helpers: encoding of the table's symbol notation, control-code parity vs the JP original,
 fixed-pitch word wrap (half-width ASCII = ~9 px per char, ~28 chars per dialogue line)."""
 import difflib, re
-from common.textcodes import encode, is_sjis_lead as SJ
-
-# control codes with parameter bytes (page-leading 0x0d takes one parameter, see ctl_seq(strict_0d))
-PARAMS = {0x0f: 1, 0x11: 1, 0x13: 1, 0x0e: 1, 0x18: 2, 0x08: 1}
+from common.textcodes import encode, is_sjis_lead as SJ, PARAMS, PC_ONLY_MARKUP
 
 def enc(en):
-    """symbol-notation English -> bytes. PC-only markup (circled 16-18) dropped; residual non-ASCII is a lint error (checked by caller)."""
-    for k in '\u246f\u2470\u2471': en = en.replace(k, '')
+    """symbol-notation English -> bytes, PC-only markup dropped"""
+    for k in PC_ONLY_MARKUP: en = en.replace(k, '')
     return encode(en, True, True)
 
 def ctl_seq(b, d0=True):

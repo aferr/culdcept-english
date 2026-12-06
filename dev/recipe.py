@@ -35,9 +35,6 @@ class Encoder:
             if n > best[0]: best = (n, c, p)
         return best
 
-    def max_run(self, s):
-        return max((self.longest(s, i)[0] for i in range(len(s))), default=0)
-
     def encode(self, s, min_ref=MIN_REF):
         out = []; i = 0
         while i < len(s):

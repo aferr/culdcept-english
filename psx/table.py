@@ -20,7 +20,6 @@ from . import mipsref
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 
 
-def esc(s): return s.replace('\t', '\\t').replace('\n', '\\n')
 def unesc(s): return s.replace('\\t', '\t').replace('\\n', '\n')
 
 

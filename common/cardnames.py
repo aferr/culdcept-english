@@ -28,6 +28,3 @@ FULL_NAMES = {
 def full_name(pc_name):
     return FULL_NAMES.get(text_key(pc_name), pc_name)
 
-
-def is_short_name(pc_name):
-    return text_key(pc_name) in FULL_NAMES

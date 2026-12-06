@@ -28,7 +28,6 @@ from . import manual
 DELTAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'deltas')
 ENTRY = 69
 W, H = 48, 60
-SPR = W * H // 2
 
 # ---------------------------------------------------------------------------------------------- fonts
 # 10 rows per glyph: rows 0-7 cap height (baseline under row 7), x-height rows 2-7, descenders rows 8-9.

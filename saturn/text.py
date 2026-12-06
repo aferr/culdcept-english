@@ -5,7 +5,7 @@ Renderer notes. ASCII glyphs are drawn proportionally (fontpatch.py) but each gl
 10-pixel cell span. A line ending in a narrow glyph can therefore expose a stale tile in the next cell;
 the pad_* functions end such runs with 0x7F (a one-byte blank, 10 px wide).
 """
-from common.textcodes import encode, sanitize
+from common.textcodes import encode, sanitize, PC_ONLY_MARKUP
 
 # PC Xbox button names -> Saturn pad. Applied in order to all English text.
 _BUTTONS = [("A, B, RT Button", "A/B/C Button"), ("A, RT Button", "A/C Button  "), ("A or RT Button", "A or C Button"),
@@ -31,7 +31,7 @@ def init(pc):
 def enc(s, en=False):
     if en:
         for a, b in BUTTONS: s = s.replace(a, b)
-        for k in '⑯⑰⑱': s = s.replace(k, '')     # PC-only markup
+        for k in PC_ONLY_MARKUP: s = s.replace(k, '')
     out = encode(s, en)
     if en and 0x0B in out: out = pad_right_aligned(out)
     return out
