@@ -2,6 +2,8 @@
 then per record: name\\0 desc\\0 [pad 0x09 to even, bytecode]; pad 0x09 to even before each name."""
 import struct
 from .text import enc, pad_line_ends, enc_pair
+
+
 def rebuild(p, R, log=print):
     T = {}
     for r in R:

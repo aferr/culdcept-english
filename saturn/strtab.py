@@ -2,6 +2,8 @@
 segments. Rows are matched by their Japanese bytes; segments grow or shrink and the table is rewritten."""
 import struct
 from .text import enc, pad_line_ends, enc_pair
+
+
 def rebuild(d, R, log=print, name=''):
     tl = struct.unpack('>H', d[:2])[0]
     tab = [struct.unpack('>H', d[i:i + 2])[0] for i in range(0, tl, 2)]

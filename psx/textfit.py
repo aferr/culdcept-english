@@ -3,10 +3,12 @@ fixed-pitch word wrap (half-width ASCII = ~9 px per char, ~28 chars per dialogue
 import difflib, re
 from common.textcodes import encode, is_sjis_lead as SJ, PARAMS, PC_ONLY_MARKUP
 
+
 def enc(en):
     """symbol-notation English -> bytes, PC-only markup dropped"""
     for k in PC_ONLY_MARKUP: en = en.replace(k, '')
     return encode(en, True, True)
+
 
 def ctl_seq(b, d0=True):
     """sequence of control tokens (code + parameter bytes); page breaks (0x07) excluded. 0x0d = page-leading speaker command (1 param)"""
@@ -25,6 +27,8 @@ def ctl_seq(b, d0=True):
 ALLOWED = (set('\u2190\u2192\u2191\u2193\u25c6\u25c7\u25b3\u25a1\u25cb\uff0a\uff05\uff08\uff09\uff1a\uff06\u00d7\u221e\u03b1\u03b2\u3000'
                '\u300c\u300d\u7d42\uff4f\uff4e\uff54\uff44\uff45\uff49\uff52\uff41\uff43\uff53\uff4d\uff34')
            | set(chr(c) for c in range(0xFF21, 0xFF5B)) | set(chr(c) for c in range(0xFF10, 0xFF1A)))
+
+
 def sj_ok(b, jb=b''):
     """English text may contain only ASCII, control codes, half-width icon glyphs (0xA1-0xDF) and a small set of deliberate JP-font glyphs (arrows, full-width Latin...)"""
     i = 0; n = len(b)
@@ -39,6 +43,7 @@ def sj_ok(b, jb=b''):
         elif SJ(c): return False
         else: i += 1
     return True
+
 
 # ------------------------------------------------------------------ wrapping
 def _tokens(b):
@@ -56,11 +61,14 @@ def _tokens(b):
     return out
 
 NAMEW = 8   # width reserved for a substituted name / %s
+
+
 def _w(t):
     k, v = t
     if k == 'x': return 2 if len(v) == 2 else 1
     if k == 'c': return NAMEW if v[0] == 0x13 else 0
     return 1
+
 
 def _words(tokens):
     words = []; cur = []
@@ -70,6 +78,7 @@ def _words(tokens):
         else: cur.append(t)
     if cur: words.append(cur)
     return words
+
 
 def fill(tokens, width):
     """greedy word fill; tokens may contain 'w' breaks. -> list of lines (each a bytes object)"""
@@ -89,6 +98,7 @@ def fill(tokens, width):
             lines.append(line[:width]); line = line[width:]; lw = len(line)
     if line or not lines: lines.append(line)
     return lines
+
 
 def wrap_pages(e, width, maxlines, split_pages=True, namew=None, balance=False):
     """Dialogue text: re-flow each page (pages start after 0x07 or at a 0x0f speaker command); leading control tokens and trailing control
@@ -140,6 +150,7 @@ def wrap_pages(e, width, maxlines, split_pages=True, namew=None, balance=False):
         if sep: out += b'\x07'
     return bytes(out)
 
+
 # ------------------------------------------------------------------ control-code repair (PC text -> PSX control codes)
 def spans(b, d0=True):
     """control tokens with byte spans: [(start, end, bytes)] (page breaks 0x07 excluded; NUL = stray token)"""
@@ -153,6 +164,7 @@ def spans(b, d0=True):
             out.append((i, min(n, i + 1 + k), bytes(b[i:i + 1 + k]))); i += 1 + k; continue
         i += 1
     return out
+
 
 def repair(jb, e, d0=True):
     """make the control-token sequence of e equal to jb's: PC-only tokens deleted, tokens only the JP original has inserted
@@ -193,6 +205,7 @@ def repair(jb, e, d0=True):
         out.append(e[i]); i += 1
     return bytes(out)
 
+
 def rewrap_lines(e, limit, dup=(0x0c,)):
     """UI text: split only lines wider than `limit` characters at spaces (greedy); a leading centre code (0x0c) is repeated on the new lines.
     Existing line breaks are kept. Page breaks (0x07) end a line."""
@@ -209,6 +222,7 @@ def rewrap_lines(e, limit, dup=(0x0c,)):
         out += [lead + l for l in fill(body, limit)]
     return b'\n'.join(out)
 
+
 def pad_first_line(e):
     """centred popups (0x0c per line) are sized from their FIRST line: widen it with trailing spaces when another line is wider"""
     lines = e.split(b'\n')
@@ -217,6 +231,7 @@ def pad_first_line(e):
     if ws[0] >= max(ws[1:]): return e
     lines[0] += b' ' * (max(ws[1:]) - ws[0])
     return b'\n'.join(lines)
+
 
 def px(b):
     """pixel width estimate of a text run: ASCII ~9 px, full-width and half-width icon glyphs (0xA1-0xDF) 12 px, control codes 0"""
@@ -229,6 +244,8 @@ def px(b):
         i += 1
     return w
 TABSTOP = 90   # help key hints: 0x15 sets a tab stop at the end of the label, 0x16 jumps to it (JP: colon column at ~88 px)
+
+
 def tabpad(e):
     """help key-hint lines 'label<0x15>: text' / 'label<0x16>: text': the label before 0x15 must be at least as wide as every label before a 0x16
     (a label past the stop makes the text overprint it): pad the 0x15 label with spaces up to TABSTOP px."""
@@ -242,6 +259,7 @@ def tabpad(e):
             l = l[:j] + lab + l[k:]
         out.append(l)
     return b'\n'.join(out)
+
 
 def reflow_help(e, width=28, maxlines=4):
     """help pages: prose lines are re-filled to `width`; header (◆) and key-hint lines (colour codes / button names) keep their line breaks"""

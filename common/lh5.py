@@ -19,6 +19,7 @@ def parse_header(d):
 
 # ---------------------------------------------------------------------------------------------- decoder
 
+
 class _BitReader:
     def __init__(self, data, pos):
         self.d = data; self.p = pos; self.buf = 0; self.n = 0
@@ -118,6 +119,7 @@ def decompress(d):
 
 
 # ---------------------------------------------------------------------------------------------- encoder
+
 
 class _BitWriter:
     def __init__(self): self.out = bytearray(); self.acc = 0; self.n = 0

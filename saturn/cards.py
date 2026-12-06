@@ -1,6 +1,8 @@
 """Card records (DT0 entry 3, even sub-entries): rewrite name/ability/description by text match."""
 import struct
 from .text import enc, pad_ui
+
+
 def groups(R):
     g = []; last = 1 << 30
     for r in R:
@@ -8,11 +10,15 @@ def groups(R):
         if o <= last and (not g or o < 0x40): g.append([])
         g[-1].append(r); last = o
     return g
+
+
 def fields(q):
     h = [int.from_bytes(q[i:i + 2], 'big') for i in range(0, 0x2C, 2)]
     def cstr(o): e = q.index(0, o); return bytes(q[o:e])
     name = cstr(0x2C); ao = 0x2C + len(name) + 1
     return h, name, cstr(ao), cstr(h[1])
+
+
 def rebuild(q, rows, log=None, idx=0):
     q = bytearray(q)
     h, name, abil, dsc = fields(q)

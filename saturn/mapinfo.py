@@ -1,6 +1,8 @@
 """DT0 082: map info records (even parts): u32 name_off(0x18), u32 desc_off, 4 x u32 values, name, desc."""
 import struct
 from .text import enc, pad_line_ends, enc_pair
+
+
 def rebuild_all(parts, R, log=print):
     pairs = {}
     for i in range(0, len(R) - 1):

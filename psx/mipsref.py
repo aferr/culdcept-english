@@ -3,6 +3,8 @@ find(buf, base, targets) -> {target: [ref,...]}, ref = ('ptr', off) | ('lo', off
 A 'lo' ref is a lui/<addiu|ori|load|store> pair proven to form exactly a target address (register not overwritten between)."""
 import struct, collections
 USE = {8, 9, 0xd, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x28, 0x29, 0x2a, 0x2b, 0x2e, 0x31, 0x39, 0x32, 0x3a}
+
+
 def _dst(v):
     op = v >> 26
     if op == 0:
@@ -13,6 +15,8 @@ def _dst(v):
     if op == 2: return None
     if op == 0x10 or op == 0x12: return (v >> 16) & 31 if (v >> 21) & 31 in (0, 2) else None
     return (v >> 16) & 31
+
+
 def find(buf, base, targets, window=48):
     n = len(buf) // 4; W = struct.unpack('<%dI' % n, buf[:n * 4]); out = collections.defaultdict(list)
     for i, w in enumerate(W):

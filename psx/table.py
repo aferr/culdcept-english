@@ -60,6 +60,7 @@ def pc_rows(pc):
 
 # ---------------------------------------------------------------- string inventory
 
+
 def _kana_kanji(t):
     """(Japanese characters, other visible characters), ignoring codes and escapes"""
     t = re.sub(r'\\x[0-9a-f]{2}', '', t); t = re.sub('%[-0-9]*z?[dscx]', '', t)
