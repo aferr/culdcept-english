@@ -1,0 +1,40 @@
+name: Bug report or translation fix
+description: A build problem, a crash, or text that is wrong, clipped or still Japanese.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post or link ROMs, disc images, BIOS files or patched images. Issues that do will be deleted.
+        Screenshots of the problem are welcome.
+  - type: dropdown
+    id: console
+    attributes:
+      label: Version
+      options: [Saturn, PlayStation]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you saw, where in the game, and how to get there. For text issues, the current and suggested English.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Emulator or hardware
+      placeholder: e.g. Beetle PSX in RetroArch 1.x on Linux
+  - type: textarea
+    id: build
+    attributes:
+      label: Build output
+      description: For build problems, the input hashes and the last lines the build printed.
+      render: text
+  - type: checkboxes
+    id: nodata
+    attributes:
+      label: Game data
+      options:
+        - label: This issue contains no links to ROMs, disc images, BIOS files or patched images.
+          required: true
