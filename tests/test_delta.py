@@ -1,14 +1,11 @@
-import lzma
-import numpy as np
 import pytest
 from common import delta
 
 
 def make(tmp_path, orig, new):
-    x = (np.frombuffer(orig, np.uint8) ^ np.frombuffer(new, np.uint8)).tobytes()
-    p = tmp_path / 'd.xz'
-    p.write_bytes(lzma.compress(x))
-    return str(p)
+    p = str(tmp_path / 'd.xz')
+    delta.make(orig, new, p)
+    return p
 
 
 def test_apply_restores_new(tmp_path):

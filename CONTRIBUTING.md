@@ -1,5 +1,19 @@
 # Contributing
 
+## No game data
+
+The project can only be published because it contains nothing from the games. Pull requests that add any of
+the following will be closed:
+
+- Japanese text, text from the Culdcept The First CSVs, or other game text;
+- images, fonts, disc data, executables, savestates, BIOS files or memory dumps;
+- patched images or patches made from them (xdelta, IPS, BPS);
+- game screenshots in the repository. Put screenshots in the pull request conversation instead.
+
+New or changed art goes in as a delta against the original from your disc (`common/delta.make`). English
+adapted from the PC text goes in as a recipe (below). Tests use synthetic data or read your own files at test
+time.
+
 ## Tests
 
     pip install -r requirements.txt -r requirements-dev.txt
@@ -23,8 +37,6 @@ and delete the output. Free disk: about 2 GB. A run takes a few minutes.
 - Changes to visible text must pass the fit check (`test_saturn_text_fit`, `test_psx_text_fit`: byte budget,
   line width, lines per page, no leftover PC markup). Put an emulator screenshot of the changed text in the
   pull request.
-- Never commit game data: no Japanese text, no PC CSV text, no images, disc data, savestates or BIOS. Tests
-  use synthetic data or read your own files at test time.
 - Hand-fitted English is stored as a recipe: literal text plus `{file:row:start:length}` references into the
   PC CSVs, so the repository holds only our edits (see `common/pctext.py`). `python dev/recipe.py --pc-dir DIR
   encode 'text'` writes one, `decode` reads one. Japanese strings are keyed by offset and hash.

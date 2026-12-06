@@ -14,9 +14,12 @@ This is an unofficial fan translation. It is not affiliated with or endorsed by
 OmiyaSoft or any publisher of Culdcept. Culdcept and related names are
 trademarks of their respective owners.
 
-The repository contains no game data, text or art. To use it you need your own
-legally obtained copy of the game disc and of Culdcept The First. Do not
-distribute patched images.
+The repository contains no game data, text or art. The English images are
+stored only as differences against the originals on your disc
+(`*/assets/deltas`), and the English adapted from Culdcept The First is stored
+as references into your own install. Both are useless without your copies of
+the games. To use it you need your own legally obtained copy of the game disc
+and of Culdcept The First. Do not distribute patched images.
 
 ## Inputs
 
