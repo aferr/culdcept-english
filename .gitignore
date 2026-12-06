@@ -11,3 +11,4 @@ inputs/
 *.chd
 *.csv
 .DS_Store
+dist/
