@@ -10,11 +10,13 @@ from the PC version's `CSV/en` and `CSV/jp` folders at build time.
 
 ## Notice
 
-This is an unofficial fan translation. It is not affiliated with or endorsed by OmiyaSoft or any publisher
-of Culdcept. Culdcept and related names are trademarks of their respective owners.
+This is an unofficial fan translation. It is not affiliated with or endorsed by
+OmiyaSoft or any publisher of Culdcept. Culdcept and related names are
+trademarks of their respective owners.
 
-The repository contains no game data, text or art. To use it you need your own legally obtained copy of
-the game disc and of Culdcept The First. Do not distribute patched images.
+The repository contains no game data, text or art. To use it you need your own
+legally obtained copy of the game disc and of Culdcept The First. Do not
+distribute patched images.
 
 ## Inputs
 
@@ -24,8 +26,9 @@ the game disc and of Culdcept The First. Do not distribute patched images.
 | PlayStation cue + 1 bin, MODE2/2352 | bin sha1 `f00cd612247e743231b1677c18a03cb1819f47fd` |
 | Culdcept The First install (25 CSVs) | set hash `1ac0cef855ae9f93fda067ebadd111d86dbb93c9ae9b281844fff123f837da31` |
 
-The build prints both input hashes first and warns if they differ. The set hash is the sha256 of the
-lines `name.csv:sha256(utf8 content)\n`, sorted by name, over the 25 CSVs (decoded from cp932).
+The build prints both input hashes first and warns if they differ. The set hash
+is the sha256 of the lines `name.csv:sha256(utf8 content)\n`, sorted by name,
+over the 25 CSVs (decoded from cp932).
 
 ## Requirements
 
@@ -98,5 +101,6 @@ or any image built from them.
 
 ## Credits
 
-English text: Culdcept The First (Windows), read from your install. Saturn and PlayStation patching,
-PlayStation-only translations, image and manual re-lettering: Andrew Ferraiuolo.
+English text: Culdcept The First (Windows), read from your install. Saturn and
+PlayStation patching, PlayStation-only translations, image and manual
+re-lettering: Andrew Ferraiuolo.
