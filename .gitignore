@@ -19,3 +19,4 @@ inputs/
 *.csv
 .DS_Store
 dist/
+.pytest_cache/
