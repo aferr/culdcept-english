@@ -1,0 +1,116 @@
+# id <TAB> English (symbol notation) that replaces the table row: used where the table English does not fit its slot / has wrong control codes
+EXE@8004623a	B8LandLmt
+EXE@80046245	UseLimit
+EXE@800462f1	Cast Spell
+EXE@80046325	LandInfo
+EXE@800464e9	Terrain\n
+EXE@800465cb	Sym.\n
+EXE@800465f4	Done %d%%
+EXE@80046617	Sym.
+EXE@80046621	Total
+EXE@800467b2	Warp
+EXE@80046820	Sup/{002_08:61:8:23}
+EXE@80046939	%c transformed
+EXE@800469e7	Castle
+EXE@80046a0c	 back
+EXE@80046a7c	←→: Vibration②(Per player)
+EXE@80046bb9	 Suspend
+EXE@80046f9e	③Not enough{000_08:6:16:12}.\n③Insert another Memory Card or\n③delete unneeded data using\n③the Memory Card manager.
+EXE@8004711f	Som{001_08_en_xbox:126:19:13} is corrupt.\nWhat will you do?\n\u3000
+EXE@80047320	Disable bad part & use\n\u3000
+EXE@8005ddc0	PocoPoco
+e001@13a	K?③Unsaved players:\n
+e001@7	⑩Book
+e001@3e4	%d:
+e001@628	%s's Book②%s %2dpc
+e001@5c	Players\n
+e001@32c	③Players
+e001@384	③Join
+e001@410	③Map
+e001@d70	③Order
+e001@107c	③Rename
+e001@10c8	③Copy
+EXE@80046b86	 Screen Height %-d\n①
+EXE@80046b9e	 Exit
+EXE@80046b35	 {001_08_en_xbox:144:0:13}1 2 3 4 5 Slow\n①
+EXE@80046b0a	 {001_08_en_xbox:145:0:24}\n①
+EXE@80046b5d	 Vibration    On     Off\n①
+EXE@80046806	%s bought {002_08:120:10:10}
+EXE@80046be1	\uff23\uff35\uff2c\uff24\x81\x40\x81\x40\uff30\uff4c\uff41\uff59\uff45\uff52%-7zs%2zd Books\x81\x40%3zd Cards
+EXE@80046dfe	③Data{001_08_en_xbox:80:4:15} on card.\n③Overwrite it?\n
+EXE@80046ed6	③Memory Card not formatted
+EXE@80046f02	③Memory Card not formatted.\n③Format it?\n
+EXE@80047052	③The Memory Card is damaged.\n③Insert a different one.
+EXE@80047098	③This Memory Card has no data.\n③Insert a different one.
+EXE@80047158	③A Book in the data is corrupt.\n③It was disabled.
+EXE@800471e6	③The suspended save is corrupt\n③and was disabled.
+EXE@80047267	③Not enough{000_08:6:16:12}.\n③Overwrite unneeded data?\n
+EXE@80047351	③You are loading{001_08_en_xbox:132:6:13}③{062_002_00_en_xbox:2:62:14}name. Load it?\n
+e000@1a0	View Goal, status, AREA,\nplayers, and other info.
+e000@20c	Level up or\nchange a{002_08:385:23:16}.\nThis ends your\nTurn.
+e000@4f0	Only Random/top Cost implemented
+e000@a48	No place to jump to
+e000@dd8	%s: %s took %s from Book
+e000@13d8	%s was revived
+e000@1814	%s: for %s,{002_08:276:7:15}cost %s\nSpells are disabled
+e001@98	③Quit game,{060_002_00:32:27:12}itle.\n③
+e001@6ac	③! CAUTION !\n①③{062_002_00_en_xbox:14:32:13} save here,\n③this game's result is lost.
+e001@b1c	③Gallery
+e001@e50	Trade{001_08_en_xbox:139:7:12}not met
+e001@f64	{001_08_en_xbox:170:0:15}D-pad: view Cards)
+e001@fd4	A book named '%s'{001_08_en_xbox:113:26:16}
+e110.p10@28	Huge looped map; a lap is\nlong, so budget your magic.\n\n{082_001-011:16:41:32}.: Shrine, Templ{082_001-011:4:82:14}2 Cards
+EXE@8004739a	③! CAUTION WHEN SAVING !\nSaving data{062_002_00_en_xbox:2:61:15}name to one\nMemory Card treats it as the same\ndata and overwrites it. Be careful.\n
+e000@f8	Help function.\nYou can also\nread the online\nmanual. Press\nSELECT any time\nto open it.
+e001@f4	{001_08_en_xbox:219:18:17}Goal: %dG\n
+e001@2a4	Create Player\n
+e001@2bc	{001_08_en_xbox:157:13:13}\n
+e001@2d4	Suspended Save\n
+
+# e276 gallery captions: the panel is 18 characters wide (hard wrap) and shows the title + 7 body lines (JP: 12 full-width chars); condensed from the PC text
+e276@c8	③Wayfarer's Inn\nIn an inn, a Cepter builds his Book and ponders tomorrow's battle and his fate.
+e276@139	③War Paladins\nHoly knights cut down foes without mercy. Those who defile their god get none.
+e276@1c3	③Cry of Victory\nA dwarf {003_001-361:629:41:12}Fire Giant. Items, Support and Spells can turn a hopeless fight.
+e276@26d	③At the Tavern\nEven in chaotic times the tavern is a haven, the best place for Cepters to gather info.
+e276@2ed	③Dagon's Order\nMerfolk worship Dagon, lord of the seas. They await the day all land sinks and Ruedo is theirs.
+e276@39d	③Water Showdown\nA Cepter's Kraken faces Nessie,{003_001-361:120:1:13}the land. Which water titan will prevail?
+e276@41c	③The Swordsmith\nIn endless war a skilled smith is vital. He does not know his blades were part{052_002_00:0:38:12}'s design.
+e276@4ae	③Water Nymphs\nBeautiful nymphs, but never yield to their sweet lure. Even myths say it ends badly.
+e276@54c	③Capture Operation\nLizardmen capture a{003_001-361:56:1:12}. Besides humans, they are Bablashca's most prosperous race.
+e276@5c8	③Tsunami\nCepter battles often endangered innocents, so people longed{061_002_00:11:15:13}to end the fighting.
+e276@672	③Deep Sea March\nDagon, the Kelpie and countless Merfolk. The Water Cepter makes a final stand.
+e276@706	③Ghouls\nA 'corpse' in the catacombs opens its eyes and claws the careless. Ghouls love paralyzed prey.
+e276@7b8	③Wasteland Rover\nCepters wander seeking stronger Cepters. Their lonely road is watched with hostility.
+e276@848	③A Magic Show\nMany shun special Cepters as bringers of ill fortune, but children greet them with joy.
+e276@8f9	③The Temple\nA Temple grant{070_00:111:125:13} to the faithful. He kneels before Fire God Bistair and vows loyalty.
+e276@97f	③Gremlin vs Gear\nThe gremlin effect: a machine stops at the critical moment. It seems to rage in computers today.
+e276@a51	③Shot Down\nA warrior shot down the strange machine {003_001-361:77:44:13} This world hides countless unseen Creatures.
+e276@acd	③King of Fire\nFlame Lord, king of fire. All who see his red terror freeze, even the sorcerer who summoned him.
+e276@b58	③Maiden Rock\nA rock carved like a woman's face stands on Mount Koen, by unknown hands. Flyers worship it.
+e276@be2	③Goblins\nGoblins and Hobgoblins have no Element. Unprotected but cheap to summon, many sorcerers use them.
+e276@c98	③Valkyria\nThey roam the battlefields seeking true warriors, to join the gods when Baltias returns.
+e276@d28	③Sabre Claw Escape\nA creature born of sorcerers' experiments. Culdcept had even foretold such freaks.
+e276@dc0	③Berserkers\nThey slay their prey and burn the town. Nothing can stop them; they fight on though wounded.
+e276@e4c	③Fortune Tellers\nThey read the future in crystal balls. Minor {070_00:119:301:12}'s war, they later mattered to Cepters.
+e276@f06	③Dullahan\nStrongest of the Wind Creatures, with a general's might. At times he leads the army for the Cepter.
+e276@f86	③Warrior's Rest\nA Fighter who barely beat the invading Golem. Without{002_08:170:3:12}s, every battle shortens his life.
+e276@101a	③{003_001-361:651:0:13}\nT{070_00:83:98:14}the confident dragon saw was {003_001-361:651:0:13}, the sword that appeared in its foe's hand.
+e276@1093	③Victory Feast\nTheir Cepter has won. The victory feast went on until dawn.
+e276@10ef	③Support\nPirates and Bandits look weak, but their Support ability borrows {003_001-361:724:16:14}s' strength.
+e276@1186	③Doragonoid\nUnlike other dragons, Doragonoids use every Item. Intelligent, they built a culture of their own.
+e276@1204	③Undead Horde\nVisit a graveyard at midnight {070_00:119:301:12} and see the cursed dead wander, eternally thirsty.
+e276@12c8	③Wyvern Squadron\nWyverns are the fastest {070_00:119:301:13} Master riding them and form an unbeatable unit.
+e276@1375	③Fighting Machines\nCuldra foresaw future technology and wrote it into Culdcept, so sorcerers also fought mechanical life.
+e276@1429	③Arm Wrestling\nA{071_00_en_xbox:60:89:14}rength can't be gauged by ST/HP alone. Many have powerful{062_002_00_en_xbox:14:231:18}.
+e276@14a9	③Ninja\nHigh ST and HP, {002_08:438:0:13}, and Scroll criticals. The star of the Neutral Creatures.
+e276@1505	③The Dragons\nDragons wield{070_00:0:193:13}compared to other races, and their battles are truly epic.
+e276@1561	③Mutation\nThe Spell Mutation raises MHP by 20! Powerful, but with side effects the target hates.
+e276@15f2	③Death's Messenger\nMost who meet a Wraith meet death. Once its task is done, the Wraith vanishes too.
+e276@1666	③Kraken Attack\nThose sailing out from Bablashca were often attacked by this giant. Ruedo's sea charts remain incomplete.
+e276@16ee	③Creature Party\nUsually seen as scary or gross, but look closely and thes{062_002_00_en_xbox:2:130:12}are rather cute.
+e276@176d	③Bonus\nPokko-poko-po~!\n(The last picture in the Gallery, poco. Please keep playing Culdcept, poco!)
+e001@c8c	③Player of '%s':\n③Press \uff88 or \uff8b button
+e072.s@49e	⑪\x39{053_002_00:18:0:19} {053_002_00:18:20:22}oppose{053_002_00:18:55:23}
+e072.s@516	⑪\x3a{053_002_00:20:0:28} Offering land {053_002_00:20:45:13} is a{053_002_00:20:68:16}
+e073.s@f8	⑪\x37Why so gloomy, everyone? What'{054_002_00:2:39:13} {054_002_00:2:53:20}
+e073.s@6c2	⑪\x36{054_002_00:30:0:12}oo cruel! {054_002_00:30:29:23} {054_002_00:30:53:20}

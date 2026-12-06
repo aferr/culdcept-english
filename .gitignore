@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+work/
+out/
+inputs/
+*.bin
+*.cue
+*.iso
+*.chd
+*.csv
+.DS_Store

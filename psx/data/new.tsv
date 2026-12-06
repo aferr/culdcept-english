@@ -1,0 +1,498 @@
+# Hand-written English for PSX strings without an exact PC match. Key = hash of the JP text (h:...). columns: key, en, kind, notes, where
+h:8eedc509dedbc28d6099	Map\n	new		EXE@800465bb
+h:3e028d3524dc034b5c9c	Area %d/%d②%s	new		EXE@800467bc
+h:8df800c9fe378f7735d3	Owner⑤\uff1a%s\nValue⑥\uff1a%4d\nToll\uff1a%4d\nLevel⑥\uff1a%d%c%s	new		EXE@8004683e
+h:01e87d7daa8b4ecfb931	←→: Change sound mode②(Global)	new		EXE@80046a26
+h:0934440f759a1bfd03ea	←→: Change message speed②(Global)	new		EXE@80046a53
+h:040f2272685b308c8786	←→: Toggle vibration②(Per player)	new		EXE@80046a7c
+h:801eb517de12b556e4aa	\uff88\uff8b: Adjust screen position②(Global)	new		EXE@80046a9f
+h:d765685e5fcba1b40b44	{001_08_en_xbox:147:0:13}	new		EXE@80046aca
+h:ff2b68c6bb87aa6fa1b0	↑↓: Adjust height \uff88\uff8b: OK \uff89: Cancel	new		EXE@80046adb
+h:df255ccf1551c773ade7	\u3000Message\u3000\u3000\u3000Fast\u30001 2 3 4 5\u3000Slow\n①	new	settings row: pixel layout, fit with tx.layout at build	EXE@80046b35
+h:36bddd39b0176ae9338b	\u3000Vibration\u3000\u3000\u3000\u3000\u3000\u3000On\u3000\u3000\u3000\u3000Off\n①	new	settings row: pixel layout	EXE@80046b5d
+h:05b34d0ad4a591ff3d04	\u3000Screen Height    %-d\n①	new		EXE@80046b86
+h:53da02677fd6904fd453	%-7zs%s②Cleared%2d	new	save-slot list: player, book, stages cleared; width-limited	EXE@80046ba5
+h:3169a73624fd380f788b	 Suspended	new		EXE@80046bb9
+h:d356ea08ec4ef2bd555a	    \u3000\u3000	new	whitespace only	EXE@80046bc3
+h:1998f25ce8dee88d76e5	Culdcept Player\u3000%-7zs%2zd Books\u3000%3zd Cards	new	Memory Card save title (block header comment, 64 byte limit; check BIOS shows ASCII)	EXE@80046be1
+h:46f1b180b3b4c5a18f61	③Save Player	new		EXE@80046c17
+h:f9c4ed7e7c0ff71f7f4d	③Save to where?\n	new		EXE@80046c29
+h:a970e6512091b36eb55a	③Load Player	new		EXE@80046c42
+h:7d74a5a6ab1daa8c7636	③Load from where?\n	new		EXE@80046c54
+h:1b7e4cd70e776f693b2e	Select a slot that has a Memory Card	new		EXE@80046c6f
+h:3dd546b42b9dada8770b	③Load which player?\n	new		EXE@80046ca2
+h:3f4547ffaff2d3ed4284	③Load Map Data	new		EXE@80046cc5
+h:a3f93754917075946a73	③Load which map data?\n	new		EXE@80046cd9
+h:76f8402b71a096e08b1a	Slot %d\n	new		EXE@80046cfe
+h:085b3c8cc58424d564af	Slot %d-%c\n	new		EXE@80046d0b
+h:f3c486ac9906f7a53e56	③Checking the Memory Card...\n③Do not remove the Memory Card	new		EXE@80046d1b
+h:8a8b8362a85287bc02a5	③Loading data...\n③Do not remove the Memory Card	new		EXE@80046d63
+h:5c970c15c667b629f1a6	③{001_08_en_xbox:43:0:15}the data.\n③Try loading again?\n	new		EXE@80046da5
+h:16a9b270d603572659c3	③Load complete	new		EXE@80046de0
+h:f327770e3cc4d860a48f	③Data{001_08_en_xbox:80:4:15} on the card.\n③Overwrite it?\n	new	2-line box: line 1 may be long	EXE@80046dfe
+h:91e7bb76661ce50ac463	③Saving data...\n③Do not remove the Memory Card	new		EXE@80046e3b
+h:f5b803510234f2d24e29	③Save complete	new		EXE@80046e7d
+h:33eb2e593ebd4e945775	③{001_08_en_xbox:48:0:16}he data.\n③Try saving again?\n	new		EXE@80046e9b
+h:01c6988e176ca3d1a830	③The Memory Card is not formatted	new		EXE@80046ed6
+h:1d1692682c173cf4715a	③The Memory Card is not formatted.\n③Format it?\n	new		EXE@80046f02
+h:269c50712bcc3a67cea8	①③Formatting...	new		EXE@80046f47
+h:064ce6c9fb0bb4b2082c	③Format failed	new		EXE@80046f66
+h:850dac88b36b2b8444cf	③Format complete	new		EXE@80046f82
+h:339c68e36f012e97d275	③Not enough{000_08:6:16:12}.\n③Insert another Memory Card, or\n③delete unneeded data on the\n③Memory Card management screen.	new		EXE@80046f9e
+h:29a02d5f3edfcd2acf33	③No Memory Card found.\n③Please insert a Memory Card.	new		EXE@80047012
+h:92e9fc6c330196fa6ae8	③The Memory Card is damaged.\n③Please insert a different Memory Card.	new		EXE@80047052
+h:7b5f7c17d7eb815dec03	③This Memory Card has no data.\n③Please insert a different Memory Card.	new		EXE@80047098
+h:eda02de66dcbfb95cf6c	③Th{001_08_en_xbox:126:19:13} is corrupted.\n③Try loading again?\n	new		EXE@800470e4
+h:9ea970b3cb7651039cc2	Part of th{001_08_en_xbox:126:19:13} is corrupted.\nWhat w{001_08_en_xbox:48:24:17}do?\n\u3000	new		EXE@8004711f
+h:7d8f7513277071fdf374	③A Book in the loaded data is corrupted.\n③The corrupted Book was disabled.	new		EXE@80047158
+h:d891c1ad49881bb0cb9a	③No Books were left, so a\n③new "Book" was created.	new		EXE@800471a6
+h:7e465b3e6fa6c5500ab9	③The suspended save in the loaded data\n③was corrupted and has been disabled.	new		EXE@800471e6
+h:d99ef28dd3716f27f652	③The map data is corrupted.\n③Try loading again?\n	new		EXE@80047230
+h:d17a303e225834a0ebe2	③Not enough{000_08:6:16:12}.\n③Overwrite unneeded{001_08_en_xbox:81:8:12}?\n	new		EXE@80047267
+h:845e5814f5b4af4c61c8	③Overwrite which player?\n	new		EXE@800472ac
+h:2ddd3002145c6a80d763	③Overwrite '%s'\n③with '%s'?\n	new		EXE@800472cf
+h:b6df75c755596c8f0ae1	Try loading again\n\u3000	new		EXE@80047306
+h:30c0d911fe0419c93100	Disable the corrupted part and use it\n\u3000	new		EXE@80047320
+h:54fcbcae55bb161d3397	Cancel loading	new		EXE@80047342
+h:40287fe005dcfe5dacaf	③You are about to load{001_08_en_xbox:132:6:13}③{062_002_00_en_xbox:2:62:14}name. Load it?\n	new		EXE@80047351
+h:e062c0c7289d25818217	③! CAUTION WHEN SAVING !\nSaving data{062_002_00_en_xbox:2:61:15}name to one\nMemory Card treats it as the same data\nand overwrites it. Be careful.\n	new	4 text lines; JP has 4	EXE@8004739a
+h:423e89ca136761a753ea	Save progress to\nMemory Card and\nquit the game.\nNext time, resume\nfrom this point.\nSuspend before\nu{071_00_en_xbox:13:93:12}.	new	help panel text: 7 lines like JP, lines longer than PC style (check width)	e000@68
+h:f183d725cde519ee4101	Help function.\nYou can also read\nthe online manual.\nPress SELECT any\ntime to open it.	new	help panel; check width	e000@f8
+h:0285f62e4bd84dd1dbdc	③Info	new		e000@2b4
+h:3b3d95308214480da4c4	③Sell	new		e000@2bc
+h:c897fe5f18a34415e365	③Buy	new		e000@2c4
+h:12a21a9b868ec7fe8879	How many?\n\xf0%3d*%3d\nTotal②\xf0%d	new	\xf0 = money glyph	e000@2cc
+h:83478934ce6e9c6151b1	ERR	new		e000@3f4
+h:f49a44b11755d0e962f8	Returned	new		e000@3fc
+h:856c51e79182423336cf	Random: only{003_001-361:733:29:13} is implemented	new	debug text	e000@4f0
+h:5f92ac8a69726ab4254d	Random is not supported	new	debug text	e000@520
+h:8924cc46da04d2e2df01	Half-cost Spell ×	new		e000@644
+h:4deb9947f2024c924846	No{002_08:170:3:12}	new		e000@658
+h:655145200798b42209b9	Unsupp.	new	debug text	e000@784
+h:f6538e27b00561f01ba3	Land Effect N/A	new		e000@bd0
+h:6a5d9674aadd14bd3639	{002_08:223:0:12}destroyed	new		e000@d48
+h:8ea3ff85a48a38f7af82	%s destroyed\n%s's %s	new		e000@d78
+h:ac98c21f9e0515a76970	C Defeated	new		e000@f18
+h:a210acc3f3efdf2e7094	{002_08:310:0:12}were paralyzed,\nso the curse was lifted	new		e000@f7c
+h:f0da2cb77311c39b1fdd	Damage to %s: %dG	new		e000@145c
+h:14d73f72ab88e008d85d	%s's Book was restored	new		e000@17fc
+h:6d3f195ae0224605766d	No effect	new		e000@1888
+h:b378e984210c339285ae	Back	new		e000@197c
+h:9fddb82adf8f5df0dd51	Exit	new		e000@1988
+h:60dbc6b080227f76f937	Destroy	new		e000@4c25f
+h:79c87d85d08b32cddb5b	Land Boom	new		e000@4c264
+h:b7f8b005e8a518cc4d34	Self-Damage %d	fuzzy		e000@350
+h:4689edf1f9cb85042e89	Land Lv +1	fuzzy		e000@4c26d
+h:af1153bd09c2d86e3449	Manage Players\n	new		e001@5c
+h:d3cab06b4a33f9f4092f	Quit Game\n	new		e001@78
+h:8107df1e46d48a245dc0	③Quit the game and{060_002_00:32:27:15}title.\n③	new		e001@98
+h:a6c85467ced1333d71f4	①\n③Caution: Not saved	new		e001@d4
+h:df7356e1523ecf4e9037	K?③The following players have not been saved:\n	new	leading 'K?' are stray bytes kept as in JP	e001@13a
+h:014268dedb8b43dee5fc	Return to Title	new		e001@190
+h:f658c523fa00bddba514	Battle Game	new		e001@1a0
+h:ab052d358e303d61d8f0	Accepting Players	new		e001@1ac
+h:bd0c7df2ef8bc5d71c50	CPU Player: %s	new		e001@1c4
+h:ec9ce0ea19a1e91ca867	Edit Name	new		e001@208
+h:5a85ae38915205c2ab3d	Create '%s'?\n	new		e001@25c
+h:31d42e90c4404cf382b1	Load{001_08_en_xbox:122:5:12}\n	new		e001@288
+h:a0780812d66dca16d931	{001_08_en_xbox:157:13:13} Screen\n	new		e001@2bc
+h:a7aab01c39bf648faed9	From Suspended Save\n	new		e001@2d4
+h:5150e6a309753162263b	R{060_002_00:32:29:13}previous screen	new		e001@30c
+h:0e72b3304d847f5e98fe	What now?\n	new		e001@320
+h:1f42d66b4ee40ccf638a	③Manage Players	new		e001@32c
+h:06020eda81d25dde6762	Settings\n	new		e001@36c
+h:4bbc21a5d6c228d3df85	Withdraw\n	new		e001@374
+h:ddff30d492e1a202c960	③Player Entry	new		e001@384
+h:0e75da8d96db3a128daf	Load\n	new		e001@394
+h:06edadc9df24f9e21a48	New\n	new		e001@39c
+h:3593b6c60a207acef362	This player is not saved.\nWithdraw anyway?\n	new		e001@3ac
+h:9e8dff298048824adef7	{001_08_en_xbox:138:0:12}	new		e001@3f8
+h:4201d10f146a738c8cab	Choose CPU{001_08_en_xbox:77:5:12}hatter	new		e001@434
+h:da56994d26c5a62fb8d1	Choose the BGM	new		e001@464
+h:265f5d386d2e36878dfd	Shuffle	new		e001@4a0
+h:6f5de510e11de8b4c55e	Standard	new		e001@4ac
+h:477733c49a77b3806e42	③Game Options\n①\u3000Confirm\n①\u3000{001_08_en_xbox:39:0:12}\n\u3000Claim Cards②%dpc\n\u3000BGM②%s\n\u3000Dialogue②%s\n	new		e001@4bc
+h:429941423a267ed0dbc5	\u3000Lands②%s	new		e001@508
+h:d88a301bb0d311ae8e85	Start the game with these options	new		e001@514
+h:e3a6254c81381b7a470a	{001_08_en_xbox:142:0:19}character active	new		e001@54c
+h:3e9054b1096414fa4561	Needs 50 Cards to use	new		e001@59c
+h:03e76f8408c91f3a464a	{001_08_en_xbox:58:0:13}	new		e001@5bc
+h:7a24db9d13397cac4e27	③%s's Book	new		e001@5d4
+h:5507007b715c4d6389ba	Current②%s	new		e001@64c
+h:899a54ef2a13f34c5ac6	①③Save %s's Data	new		e001@698
+h:1bd5c9d9c2316ed0f43b	③! CAUTION !\n①③{062_002_00_en_xbox:14:32:13} save h{071_00_en_xbox:54:1:12}not\n③keep this game's result.	new		e001@6ac
+h:37f970b27e9dcd9bcbf8	\n\n\n③%d Left	new		e001@6f4
+h:c4c44877867132805fe5	%c%s②%2d Books	new		e001@748
+h:e9f767734768fb674def	A\uff9f Card	new		e001@76e
+h:09228d7a3f947abc2968	Enter the Gallery	new		e001@834
+h:86c06184b15877c895ed	Withdraw from the game	new		e001@844
+h:2fe17a015d378a57162d	Change various settings	new		e001@858
+h:1bf06be7cb1452ee9c00	{001_08_en_xbox:127:0:17}another player	new		e001@86c
+h:a7964b6b0d696f4041c4	Sa{001_08_en_xbox:126:18:14} to a Memory Card	new		e001@890
+h:fed2f687e47d1a02f189	View Stock	new		e001@8c0
+h:a5a83f0ea32727fc860c	Load{001_08_en_xbox:81:8:13}from a Memory Card	new		e001@904
+h:c71004e74f4d7d85ae70	Discard (l{001_08_en_xbox:100:12:13}	new		e001@a30
+h:6b75775c4a65484a7a0b	\uff88\uff8b: Show Image	new		e001@af8
+h:a46b4464a88f77092945	\uff88\uff8b: Play Movie	new		e001@b0c
+h:1494b39c8e1c3e7ea6f5	%s's Collection②%d/%d pc	new		e001@b24
+h:bc63717065fc4b7b02b2	Duplicate Book	new		e001@be8
+h:173d53795fff9917b39e	Delete Book	new		e001@c00
+h:b8843bcdeaacc468146c	Select a CPU character	new		e001@c38
+h:8f3f9b4fbe7779ad3a66	\uff89: Previous Player	new		e001@c60
+h:e4257dea044c3ff766fe	\uff89: Back	new		e001@c78
+h:1dde156293f2da5f570f	③Player of '%s':\n③Press the \uff88 or \uff8b button	new		e001@c8c
+h:fa904ff412382b5a5d1a	③Join Battle	new		e001@cbc
+h:1dc1a527b9b44707e2cf	③Add another CPU character?\n③	new		e001@cd0
+h:8927ca8dde8c0c76c1d3	Select a{001_08_en_xbox:159:6:11}trade with	new		e001@ddc
+h:4d66a256093fe9364345	Trade with whom?\n	new		e001@e00
+h:d1b39c4a1f84ebedc61c	③Trade complete	new		e001@fc4
+h:542fa51297175c2aa0fa	Return to title	new		e001@101c
+h:d080e25c2ea5a3d30928	Change{001_08_en_xbox:119:9:13}?\n	new		e001@108c
+h:eb02dcc84b52003dd3c6	Delete '%s'?\n	new		e001@10b0
+h:7efb1705dc580f772294	③Copy Book	new		e001@10c8
+h:50c4b2bc96191fdd0ccc	Make a copy of '%s'\nnamed '%s'?\n	new		e001@10d8
+h:a94bc019ba4226dcca5a	Win Rate②%d.%d%%{001_08_en_xbox:184:48:10}②%3d/%d\n\xa0%2d/%4d\n\uff61%2d/%4d\uff62%2d/%4d\n\uff63%2d/%4d\uff64%2d/%4d\n\uff70%2d/%4d\uff84%2d/%4d\n\n②\uff8d{001_08_en_xbox:109:9:13}	new		e001@13270
+h:a938eee4992cb5e0cabd	Win Rate②%d.%d%%{001_08_en_xbox:184:48:10}②%3d/%d\n\xa0%2d/%4d\n\uff61%2d/%4d\uff62%2d/%4d\n\uff63%2d/%4d\uff64%2d/%4d\n\uff70%2d/%4d\uff84%2d/%4d\n\n②\uff8d{001_08_en_xbox:109:9:13}	new		e001@132e0
+h:feb6c7045bdff634ae32	Win Rate②%d.%d%%{001_08_en_xbox:184:48:10}②%3d/%d\n\uff68%2d/%4d\n\uff69%2d/%4d\uff6a%2d/%4d\n\uff6b%2d/%4d\uff6c%2d/%4d\n\uff70%2d/%4d\uff84%2d/%4d\n\n②\uff8d{001_08_en_xbox:109:9:13}	new		e001@13350
+h:231b38b5813738de5504	Win Rate②%d.%d%%{001_08_en_xbox:184:48:10}②%3d/%d\n\uff68%2d/%4d\n\uff69%2d/%4d\uff6a%2d/%4d\n\uff6b%2d/%4d\uff6c%2d/%4d\n\uff70%2d/%4d\uff84%2d/%4d\n\n②\uff8d{001_08_en_xbox:109:9:13}	new		e001@133c0
+h:58dcbebb0531fb0179d9	\uff64⑭⑬\x80\x90⑭⑬\x80\u300c\u7d42\u300d/START: OK \uff89: Delete \uff8a: Back	new		e001@136c8
+h:d3557d6d05056ae0c6f1	Borges	new		e090.p5@adc
+h:595903f935ad101b2f82	Horn Chameleon	new	new card (PC style 15 chars max)	e090.p5@b1c
+h:adfa0c980c7c40dde3bc	Bandicoot	new	new card	e090.p5@1290
+h:f85414fd8443296c54fc	Fire Giant	new		e090.p5@1350
+h:3bf81b5902c4336372b9	Storm Giant	new		e090.p5@1a20
+h:323d9ade7b5c33db8257	Behemoth	new	new card	e090.p5@1c78
+h:2a02025fb874c6150d07	Green Mold	new	new card	e090.p5@2194
+h:e4653b46b3814e35e74e	Push-Pull	new	new card (two-headed beast, cf. pushmi-pullyu)	e090.p5@2eac
+h:1cbf7a7e9e070bbda501	Silver Plow	new	new card	e090.p5@37b4
+h:6eb1dcd248266df76cbb	Dynamite	new	new card	e090.p5@3a34
+h:19c681e9b5f7510f1292	Mujina Mask	new	new card (mujina = badger/tanuki shapeshifter; PC card 'Mujina' keeps the word)	e090.p5@4584
+h:97ed2525362254d67cfa	Anti-Element	new	new card	e090.p5@4a14
+h:66a171c5ffb660ac7522	Corruption	new	new card	e090.p5@4e3c
+h:4e5a83111f2b57154441	Squeeze	new	new card	e090.p5@5078
+h:2e4a317115ff35a6d256	Life Force	new	new card	e090.p5@5e08
+h:e3690ba0b65ac8275aff	Revival	new	new card	e090.p5@5f0c
+h:bacf9f7e78a29245fa8e	{002_08:310:0:12}gain\nRank x Laps x30{003_001-361:866:38:12}	new		e090.p14@168f
+h:d6a124fad6bad5f7f09f	Feast	new		e090.p14@1804
+h:62c669849ce4e032e8a0	{003_001-361:1038:0:12}gain 100G	new		e090.p14@1809
+h:65fc988b514256640911	Lucky Find	new		e090.p14@182e
+h:352df4d7086fcdb176a5	Hope	new		e090.p14@1884
+h:ae07c35ab4406382e9bd	{003_001-361:905:0:15}Effects from\nall Cepters	new		e090.p14@18b7
+h:a0a65de12f32800af202	Spell Ward	new		e090.p14@18e8
+h:83e4494496249f86ebb1	You cannot b{003_001-361:1066:37:12} of Spells\n(2 Rounds)	new		e090.p14@18ef
+h:865fd2c004195c59c66e	Flight	new		e090.p14@1924
+h:12bc7da19d9b2bade959	Next Turn, move\nthe total of\n2 dice	new		e090.p14@1929
+h:cf6c705e32a0d1c4b438	Arena 1	new		e110.p20@18
+h:79c00b7b01a2b38b06a7	Mid-size Symbol map.\n\n①{082_001-011:4:38:45}{082_001-011:13:75:26}9 Cards	new	PSX-only map	e110.p20@24
+h:4d2b55d171af62536cd4	Arena 2	new		e110.p22@18
+h:43167cc4f290d8be1444	Map for quick games.\n\n①Dice: 1-5{082_001-011:1:52:46}6 Cards	new		e110.p22@24
+h:55822645c666457abbd7	Arena 3	new		e110.p24@18
+h:cbabd5341e6e043b11a3	Arena 4	new		e110.p26@18
+h:1e7b91681e03404f3834	All Forts on the 3\nseparate loops are (S).\n①{082_001-011:1:43:16}{082_001-011:13:46:31}{082_001-011:19:91:22}9 Cards	new	(S) = the Fort type marker; check against map graphic	e110.p26@24
+h:cbd56747138acec6db31	Load map data\nfrom a Memory Card\n	new		e110.p28@18
+h:763e7f2b1a26c5fa159e	Load	new		e110.p28@50
+h:59426289e7de3536f0ec	③The Wayfarer's Inn\nAt the inn, a Cepter builds his Book and thinks.\nAbout tomorrow's battle... and about the fate that awaits him at the end of the fighting...	new	gallery captions: engine auto-wraps (JP has 60-char lines); verify box size in-game	e276@c8
+h:f349d5aea84efc3fac77	③Paladins o{071_00_en_xbox:45:116:12}field\nThese{003_001-361:493:1:12}s mercilessly cut down their foes{003_001-361:831:12:12}who defile the god they believe in, there is no mercy. That is their creed.	new		e276@139
+h:bdacabc8f38dbba9b713	③Cry of Victory\nThe dwarf has won{055_002_00:5:28:12}against t{003_001-361:256:42:13}.\nA victory that seem{003_001-361:997:30:12} at first glance can be seized with ease by combining Items,{062_002_00_en_xbox:31:70:15}s, and Spell attacks.	new		e276@1c3
+h:42843fa240e78d3bbcf0	③At the Tavern\nEven in an age of chaos, the tavern is where people unwind.\nFor adventurers such as Cepters, there is no better place to gather information.	new		e276@26d
+h:a408e264f403502b0f10	③Secret Order of Dagon\nMerfolk who worship Dagon, lord of the seas. The{070_00:109:82:13} before the statue of Dagon is a priest.\nThey await the day when all land sinks{070_00:106:327:13}waves and all of Ruedo becomes theirs.	new		e276@2ed
+h:ba11467d47839a0e1d81	③Showdown on the Water\nAgainst Nessie,{003_001-361:120:1:13}this land,{070_00:25:150:12}has summoned a Kraken.\nIn this deadly clash of water titans, which will prevail?	new		e276@39d
+h:141309ade6fe29e089e2	③The Swordsmith\nIn{052_002_00:8:32:12}{003_001-361:85:35:12} a skilled smith is indispensable.\nBut he does not know that the weapons he forges... and even he himself... were part{052_002_00:0:38:12}'s design.	new		e276@41c
+h:59d9b8a655c6bc99818d	③Water Spirits: Nymphs\nBeautiful nymphs. But you must not yield to their sweet temptation{003_001-361:105:12:12}do almost always meet an unhappy end, even in the myths.	new		e276@4ae
+h:620bf5fbdd29ac081004	③Capture Operation\nA band of Lizardmen capturing a{003_001-361:56:1:12}.\nExcept for humans, Lizardmen are the most prosperous humanoids {070_00:119:301:13}	new		e276@54c
+h:2b58c3e4fd5e32243d46	③Tsunami\nThe Cards used in battles between Cepters often threatened the lives of people who had{056_002_00:28:24:12}do with them.\nAnd so the people longed{061_002_00:11:15:13}to appear and bring this fighting to an end.	new		e276@5c8
+h:a718cfa46cf641545ce4	③March of the Deep\nDagon, terror of the deep sea. The Kelpie, mainstay of the water army. And countless Merfolk.\nThe Cepter who commands Water has at last unleashed them to wage the final battle.	new		e276@672
+h:481f8c44e3d3e4025c64	③Ghouls\nJust as the one searching the catacombs lets his guard down, what he took for a corpse suddenly opens its eyes and drives {003_001-361:429:35:12}into his chest.\nTo ghouls, a paralyzed human is a more welcome meal than a corpse.	new		e276@706
+h:0a01bf4280a401465cca	③Traveler of the Wastes\nCepters travel on, seeking Cepters{070_00:2:8:14} themselves. Their journey, spent in endless battle, is a lonely one.\nThe eyes that watch the traveler are always full of hostility.	new		e276@7b8
+h:c62dce8bbc0548ed61f3	③A Magic Show\nMany people shun Cepters with special powers as bringers of misfortune.\nOnly the children, who are shown wondrous things, greet them with admiration and friendliness.	new		e276@848
+h:9544777208a129fdadb1	③T{002_08:121:4:10}T{002_08:121:4:9} i{062_002_00_en_xbox:10:13:9} that{003_001-361:740:33:8}{070_00:0:194:12}to{070_00:39:31:12}{053_002_00:1:16:11}gods.\nB{057_002_00:33:31:9} {003_001-361:185:14:8} Bistair, who ha{070_00:14:387:8}ed, he kneels and pledges his loyalty.	new		e276@8f9
+h:0bcd236daa58ea20321c	③Gremlin vs. Battle Gear\nThe "gremlin effect" is when a machine that had been running well suddenly stops working at the critical moment.\nGremlins seem to rage on in modern-day Earth as well, especially inside computers.	new		e276@97f
+h:3960b510ca5c619306d6	③Shot Down\nA warrior who has shot down {003_001-361:77:44:12}, a strange fighting machine.{053_002_00:34:12:12}holds a great many Creatures that no one has ever seen before.	new		e276@a51
+h:ce9d312aaa7f2617d247	③Descent of the Fire King\nFlame Lord, king of fire. All who see him wrapped in red terror freeze in fear. Even the sorcerer who summoned him.	new		e276@acd
+h:d4aa981d4aed8f14f89d	③Maiden Rock\nOn Mount Koen there is a rock carved in the shape of a woman's face. {003_001-361:99:13:12} who carved it.\nThe mountain is an object of worship f{062_002_00_en_xbox:44:83:13}that can fly.	new		e276@b58
+h:1346db2a4fbd28f714aa	③Goblins\nGoblins and Hobgoblins are Neutral Creatures, with no{062_002_00_en_xbox:46:61:12}Earth, Water, Fire, or Wind.\nThough they lack the protection of{062_002_00_en_xbox:18:99:12} they can be summoned for littl{069_037_05:108:30:13}, so many sorcerers favor them.	new		e276@be2
+h:4b812ec6b9072ef2e3cb	③Valkyria\nThey fly over the battlefields forever in search of true warriors.\nThey are recruiting warriors to fight beside the gods, in preparation for the day Baltias regains his power.	new		e276@c98
+h:83a843283f5712cae025	③Sabre Claw Escapes\nThe Sabre Claw, a creature born of the sorcerers' experiments.\nCuldcept, the Book of Creation, had even foretold that such freakish creatures would appear.	new		e276@d28
+h:5e68910acb6628d536d8	③Berserkers\nThey slay their prey and set the town ablaze. Nothing can stop them now.\nThey will keep fighting even if it means wounding themselves.	new		e276@dc0
+h:8f5a849d3062503fea41	③Fortune Tellers\nThose who foretell the future with crystal balls and other tools. In the age of the "Battle{070_00:50:60:13}" they were of little account.\nBut later they would come to be{070_00:38:156:14}Cepters.	new		e276@e4c
+h:68b500eabe8144b294d9	③Dullahan\nAmong all Wind Creatures, he has the strength of a general.\nAt times he even takes command of the army in place of the Cepter.	new		e276@f06
+h:0b5607851aced96b70a8	③The Warrior's Rest\nA Fighter who has barely defeated the invading Golem.\nWithout{002_08:170:3:12}s to help them,{070_00:91:425:14}battle surely shortens their lives.	new		e276@f86
+h:205ae4b0f85424a08e5c	③{003_001-361:651:0:13}\nT{070_00:83:98:14}the dragon, certai{055_002_00:14:57:12}, ever saw was the dragon-slaying sword, {003_001-361:651:0:13}, that suddenly appeared in its enemy's hand.	new		e276@101a
+h:102b1bd0537d6ab7b6fe	③Victory Feast\nThe Cepter they serve has won the battle. The feas{060_002_00:2:26:12} went on until dawn.	new		e276@1093
+h:37a71256dd03179fe07f	③Support\nPirates and Bandits may look weak, but their{062_002_00_en_xbox:14:231:15}y "Support" is{070_00:24:95:12}one: it borrows the strength of {003_001-361:724:16:14}s to raise their stats.	new		e276@10ef
+h:a7832792d29ac394e41f	③Doragonoid\nUnlike other dragonkind, Doragonoids can make use of every kind of Item.\nTheir clan is highly intelligent and has built a civilization of its own.	new		e276@1186
+h:9888b53d77c2c11e48a0	③Horde of the Undead\nIf you ever visit{070_00:81:278:14}{070_00:50:60:13}, go to a graveyard at midnight.\nYou may see the dead, who cannot sleep because of a curse, wandering and suffering an eternal thirst.	new		e276@1204
+h:0b02923b159c48d0560a	③Wyvern Squadron\nWyverns boast the greatest speed {070_00:119:301:13}\nIf one could master riding them, an unbeatable un{057_002_00:14:20:13}ormed (but no one has yet succeeded).	new		e276@12c8
+h:74aa0aac629cdf37cd16	③Fighting Machines\nCuldra also foretold humanity's future technology and wrote it into Culdcept.\nSo when Culdcept fell into human hands, sorcerers had to fight unknown mechanical life as well.	new		e276@1375
+h:04e2c32bbc4e334c1a78	③Arm Wrestling\nA{071_00_en_xbox:60:89:14}rength{071_00_en_xbox:25:221:12}easured by ST/HP alone.\nMany of them have powerful{062_002_00_en_xbox:14:231:18}.	new		e276@1429
+h:c820712e5890bb24db75	③Ninja\nHigh ST and HP, {002_08:438:0:13}, and {002_08:537:0:12}s with Scrolls.\nThe Ninja is the star of the Neutral Creatures.	new		e276@14a9
+h:383f75e64de8d280630a	③The Dragons\nCompared to other races, dragons in particular wield{070_00:0:193:12}.\nBattles between dragons are truly epic.	new		e276@1505
+h:32901509e6c6701aa7f2	③Mutation\nThe Spell "Mutation" raises MHP by a full 20!\nIt is{070_00:24:95:12}spell, but it has unexpected side effects, so the one it is cast on is not at all happy about it.	new		e276@1561
+h:c05d9f68a45932be1d41	③Wraith, Messenger of Death\nMost who meet a Wraith are said to meet their death.\nAnd once its task is done, the Wraith itself vanishes too.	new		e276@15f2
+h:316e0f5e005c215c00e6	③Kraken Attack\nThose who sailed out to sea from Bablashca were often attacked by this giant monster.\nFor this reason, the sea charts of Ruedo are still incomplete.	new		e276@1666
+h:4a3e281d14dc002adc2c	③Creature Gathering\nThey are usually thought of as scary or gross, but if you look closely, thes{062_002_00_en_xbox:2:130:12}are actually rather cute.	new		e276@16ee
+h:03997e0cb29829c3508a	③Bonus\nPokko-poko-po~!\n({055_002_00:14:31:12}last picture in the Gallery, poco.\nBut please keep playing Culdcept for a {003_001-361:212:50:12} come, poco! Thank you, poco!)	new		e276@176d
+h:e2aa81933783ba9db7c7	③Opening\n③Though gods exist,\n③why does strife\n③never cease?\n③What do the gods\n③ask of us?	new		e276@17e7
+h:867b5bb254f4b8bd2fa6	③Characters\n③The Cepters vying\n③for mastery of\n③Bablashca.\n③Their aims differ,\n③but all are fated\n③to block your path.	new		e276@1853
+h:bd2b6cee65431f466209	③Prologue\n③In the midst of\n③raging war, a young\n③man will appear.\n③To you\n③I shall tell of\n③the{070_00:109:15:14}③he will take.\n	new		e276@18d3
+h:57471d9025cdeed32d35	③Ending\n③If the universe\n③cycles by the will\n③of Culdcept,\n③will new Cepters\n③and a new universe\n③be born again?	new		e276@194c
+h:d33010068706ed6082ba	③God of Fire\n③Fire has the savage\n③nature to burn up\n③even the mightiest foe.\n③Those who wield fire\n③must take care that\n③its {003_001-361:209:54:15}③never reaches their own.	new		e276@19ce
+h:1933058aad6e35c3b298	③God of Water\n③Flowing water wraps\n③even a raging warrior's\n③blow and turns it aside.\n③Those who wield water,\n③gentle as they are,\n③must not face a foe\n③without a way to crush him.	new		e276@1a60
+h:661d77df300150f9b138	③God of Earth\n③Those born of earth\n③have sturdy bodies\n③and many friends.\n③Those who wield earth\n③must never leave them\n③alone. With many friends\n③they show thei{070_00:65:373:16}	new		e276@1afc
+h:1ce9b81fec1caae53e51	③God of Wind\n③Wind has great wings\n③and overwhelms foes with speed.\n③Those who wield wind will\n③never become conquerors\n③without learning the\n③defense they lack.	new		e276@1b9a
+h:5f68a29b0d8f91762835	③Culdcept\n③The shattered Book of\n③Creation is made one again,\n③{062_002_00_en_xbox:46:82:13}or's will\n③passes on to the one\n③who holds it.	new		e276@1c2c
+h:56afde43389bccb67920	@pc	fuzzy		card001.ability
+h:ccea19cc6fe05be5a61e	@adapt {003_001-361:10:0:26}10	fuzzy	Expansion rebalance (x5 -> x10)	card003.ability
+h:ca8eb23e756899266d16	@pc	fuzzy		card007.ability
+h:4e7658b50a4f4c6e3aef	@adapt {003_001-361:29:0:40},\nbase ST only)	fuzzy		card010.ability
+h:8b84c428f01f051fe961	@pc	fuzzy		card015.ability
+h:5c2e03847386a47fd34f	@adapt Battle End:\nHP-20	fuzzy		card017.ability
+h:c41fa173ff37d8cd3827	@adapt Confusion\n(Takes 30% of\ndealt Damage)	fuzzy		card024.ability
+h:f96aa40cbf57ee67984b	{003_001-361:296:0:12}:\nall \xa0{069_037_05:50:14:13}\nBattle HP+20	fuzzy	\xa0 = icon byte (element icon)	card031.ability
+h:13ec6e3ffc147bac4a86	@adapt {003_001-361:104:0:37},\nbase stats only)	fuzzy		card037.ability
+h:84398ecb6bdd3b907eaf	@pc	fuzzy		card050.ability
+h:c4361d6e8996c816ea79	@adapt {003_001-361:175:0:22}100G	fuzzy		card059.ability
+h:4a1cc45d6612bfbe389e	Sleep:\uff68\uff69\nNo {003_001-361:178:14:10}	fuzzy		card060.ability
+h:9f82c1ba95d74e9ba154	@pc	fuzzy		card063.ability
+h:bf5020c80a019d09b02e	@adapt All\uff61{003_001-361:202:17:26}100G	fuzzy		card069.ability
+h:b802ef8c24c8bce74844	@adapt {003_001-361:225:0:25}\uff62Lands {003_001-361:225:39:17}\uff62	fuzzy		card078.ability
+h:706c727b83e317c9f758	@adapt Neutralize:\xa0{003_001-361:237:25:22}\uff61Land x10	fuzzy		card082.ability
+h:b8ff86fa75666fb907bf	@adapt All\uff62{003_001-361:202:17:26}100G	fuzzy		card091.ability
+h:ff4991698629dcc447ff	@pc	fuzzy		card094.ability
+h:6e98bfc957ba0e562b9d	@pc	fuzzy		card095.ability
+h:8a3e510bdc9f0a54dc5b	@pc	fuzzy		card109.ability
+h:7a4132e30713c6597d17	@pc	fuzzy		card114.ability
+h:92de8b59ecf4da062d3e	@adapt {003_001-361:29:0:16}{003_001-361:400:0:25}	fuzzy		card125.ability
+h:f398d448b9a707d16e63	@adapt All\uff63{003_001-361:202:17:26}100G	fuzzy		card127.ability
+h:296f76e74a77026e61a5	@pc	fuzzy		card134.ability
+h:a308c56d5c87bdaa9d6d	{003_001-361:307:0:26} \n\uff68(60%)	fuzzy		card142.ability
+h:65b6fe3c78c1fd77074e	{003_001-361:296:0:16} Creatures'\nHP-{003_001-361:202:20:14}	fuzzy		card146.ability
+h:f91eea80f3a74e75d90f	@pc	fuzzy		card151.ability
+h:6957b0cc3ec5339d949e	@adapt {003_001-361:29:16:24},\nbase ST only)	fuzzy		card154.ability
+h:b19817d57dae5443204a	Regenerat{003_001-361:412:8:17}\uff6c	fuzzy		card168.ability
+h:21008512a029b151cde9	@adapt All\uff64{003_001-361:202:17:26}100G	fuzzy		card171.ability
+h:f689c06b74c2c3a6f076	@pc	fuzzy		card179.ability
+h:3b9289ea9dce044e9e19	@adapt ST+20 /\nCritical Hit:\uff61	fuzzy		card182.ability
+h:bc6592d807105f78f1c7	@adapt ST+20 /\nCritical Hit:\uff64	fuzzy		card189.ability
+h:c57ab17136198ddb0ce1	Become \uff6b and{003_001-361:548:27:8}Poison,\nDeath{071_00_en_xbox:47:105:10}{003_001-361:1027:52:8}	fuzzy		card190.ability
+h:96dff60eb0f6edea70f5	{003_001-361:403:46:19}+1	fuzzy		card205.ability
+h:9fbb292dd31a703c176a	@pc	fuzzy		card209.ability
+h:8a2fd759cc2249720987	@adapt ST+40 / HP-20	fuzzy		card213.ability
+h:b4dc772057e2c9bec685	{003_001-361:199:0:12}wap\nUser's{003_001-361:637:15:41}	fuzzy		card218.ability
+h:22883eddfc0ade467d05	@adapt ST+20 /\nCritical Hit:\uff6a	fuzzy		card223.ability
+h:ed48204010a0451b46a9	@adapt ST+20 /\nCritical Hit:\uff6c	fuzzy		card232.ability
+h:c5b84a5dafb95b136391	@adapt {003_001-361:706:0:21}\uff68\uff69\uff6a	fuzzy		card240.ability
+h:4084181d804202b78005	@adapt ST+20 /\nCritical Hit:\uff62	fuzzy		card242.ability
+h:072b2c61228d6c372492	@adapt ST+20 /\nCritical Hit:\uff69	fuzzy		card243.ability
+h:5898e6f127deddf8f613	@adapt {003_001-361:757:0:23}20	fuzzy		card256.ability
+h:98edf0bc61fb2290ba6b	@adapt ST+20 /\nCritical Hit:\uff68	fuzzy		card257.ability
+h:7219b3cb585110bbcbd8	@adapt {003_001-361:769:0:29}\uff68\uff69\uff6a(60%)	fuzzy		card261.ability
+h:de2378dcf172a60ccda0	@adapt ST+40 /\nTakes 30% of\ndealt Damage	fuzzy		card263.ability
+h:63ba99fcf930541ab0e5	@adapt ST+20 /\nCritical Hit:\uff63	fuzzy		card265.ability
+h:b7983382305ac9b99dcb	@adapt ST+20 /\nCritical Hit:\uff6b	fuzzy		card267.ability
+h:4350328012dd616108d7	@pc	fuzzy		card274.ability
+h:51eda4fa76f2ff6cd47e	@pc	fuzzy		card276.ability
+h:5f68cf34a835d32f0144	Set{003_001-361:914:4:16}'s ST\nto 0 (Permanent)	fuzzy		card277.ability
+h:eda2eed92b032de8d7d9	@pc	fuzzy		card279.ability
+h:2d58ccd732bc11c498bc	@pc	fuzzy		card283.ability
+h:cb6e08df84014ce69824	@pc	fuzzy		card286.ability
+h:5c2792a519ea3254f06d	@pc	fuzzy		card287.ability
+h:50a1795ebb26dc24a0dd	MHP+10 to 1 of\nUser's Creatures	fuzzy		card289.ability
+h:147c5d383a244bb4ceb8	@adapt 3{003_001-361:866:1:49}	fuzzy		card293.ability
+h:cd13180fc6e5a23ec2f5	@pc	fuzzy		card295.ability
+h:6e24e988b7f2a974b965	@pc	fuzzy		card305.ability
+h:cab21489dbda28796227	@pc	fuzzy		card306.ability
+h:c727216091643425fed3	@pc	fuzzy		card307.ability
+h:5325879480af603c5017	Warp{003_001-361:821:18:15}{003_001-361:908:9:19}	fuzzy		card308.ability
+h:0852ecb4895705d26d21	@pc	fuzzy		card310.ability
+h:1486b8acca5c4f09e76d	@pc	fuzzy		card314.ability
+h:f9146393c4e7089b66ee	@pc	fuzzy		card316.ability
+h:acc7ac80eaf4e38006c2	@pc	fuzzy		card317.ability
+h:e5b43434a4b0b115ed7f	@pc	fuzzy		card318.ability
+h:2f3f8feb899a4de3260b	@adapt CPU controls\nFoe Cepter\n(2 Rounds)	fuzzy		card319.ability
+h:6d072a5dec4e997d2ac2	@pc	fuzzy		card327.ability
+h:1927317d8ea94f342675	@pc	fuzzy		card331.ability
+h:35caaf65b39dca25582c	@pc	fuzzy		card340.ability
+h:854added340c1b100e96	@adapt {003_001-361:824:0:13}Foe{003_001-361:1011:19:26}	fuzzy		card342.ability
+h:04c62a822b93c2c1f428	@pc	fuzzy		card345.ability
+h:978fe17d04af57b3575a	@adapt B8LandLimit	fuzzy	stray 'B8' bytes kept as in JP	EXE@8004623a
+h:f28199b980c8f95e8083	@pc	fuzzy		EXE@800463ac
+h:4b140a66cc1c2e4b1827	%c(Now)②\xf0%d\n	fuzzy		EXE@800465a3
+h:8a529e82991092afe680	Cleared %d%%	fuzzy		EXE@800465f4
+h:b2c118589f46905974b9	{002_08:119:0:13} for %dG?\n	fuzzy		EXE@800467e6
+h:d2c339c218f78e062045	{002_08:67:0:15}%c\n%d→%d{002_08:67:48:15}	fuzzy		EXE@80046873
+h:1ded3c02ad327182d1e8	③Level%d%c\nValue②%d→{002_08:71:30:12}%5d\n	fuzzy		EXE@80046910
+h:41a79950c9f7589b9bdb	%c{002_08:244:2:14}another form\n	fuzzy		EXE@80046939
+h:ceda13e3d1c9566edff4	@pc	fuzzy		EXE@80046bcc
+h:833a71fb7c81fd2312f1	Dark Abyss B	fuzzy		EXE@800474dc
+h:6181303475880a0338e1	Male3	fuzzy		EXE@8005dd84
+h:7adca16d6a0b00474eec	Female3	fuzzy		EXE@8005dd98
+h:9900220452dd7718b34e	\uff80%s's %s is paralyzed,\nso Items cannot be used	fuzzy		e000@303
+h:df452b8d8aaf414a2bc1	{002_08:170:0:15}	fuzzy		e000@730
+h:037a2707bf76924ee429	Lost	fuzzy		e000@9c8
+h:a9fca17f81f7e463e752	Gained	fuzzy		e000@9d0
+h:b4367a9fb4a39c646fd7	%s: %s\n%c{002_08:237:19:11}	fuzzy		e000@dc0
+h:a949c7927dd9040da693	No %c Symbols, so\nthe Offering had no effect	fuzzy		e000@fac
+h:721256c5a848f61f0a77	%s%s\n{002_08:67:0:15}	fuzzy		e000@fe0
+h:3b3aa5c9945a5afb08dd	{002_08:309:0:13}\nall Forts	fuzzy		e000@16d0
+h:318ec56cbdc4e956bcf8	{002_08:276:0:16}\n{002_08:276:16:13}\n\nSpells cannot be used	fuzzy		e000@1814
+h:1fc42f2bd9bfeb756da0	Player %d: %s%s	fuzzy		e001@1e0
+h:3f273d4da22258eb03e0	③{001_08_en_xbox:80:0:21}③Cannot use '%s'\n	fuzzy		e001@224
+h:19db35762e2c2864e742	{001_08_en_xbox:246:0:19}\n	fuzzy		e001@2a4
+h:4560c2acf81970154ee9	③{001_08_en_xbox:72:0:12}	fuzzy		e001@584
+h:f60e681bdae62b9933a5	Edit books	fuzzy		e001@8d4
+h:2256b2a59306d5f56ec6	QTY%d\nHave %d\nMax %d\nSet %d	fuzzy		e001@a6c
+h:52a81d491f498843c999	\uff8d{001_08_en_xbox:110:22:13}	fuzzy		e001@ab4
+h:3bae1ee37f2865e453ef	{001_08_en_xbox:141:0:15}\u3000\uff8d{001_08_en_xbox:110:22:13}	fuzzy		e001@ac4
+h:3bc6be75f29af2e7dd69	{001_08_en_xbox:88:0:32}	fuzzy		e001@ba4
+h:b15179460496cd4a3a94	Rename Book	fuzzy		e001@bd4
+h:047f5f647554aa4efac2	{001_08_en_xbox:72:0:12}	fuzzy		e001@d54
+h:e0a0e1b4759b234be9a9	%s and %s: Card Trade	fuzzy		e001@dc8
+h:3f6bc76b640515994fe5	{001_08_en_xbox:164:0:18} type{001_08_en_xbox:164:18:17}, 1 each\n⑬\x09Caution: Trading a Card you hold 2+ of means you cannot trade it back\n(you will hold 1+, so the rival cannot get it back)⑬\x0f	fuzzy	long; check box	e001@eac
+h:7dc7a1ecb730bed38bd8	{001_08_en_xbox:170:0:15}use the direction keys{001_08_en_xbox:170:18:16}	fuzzy		e001@f64
+h:4a9b81eb438d7ed91663	{057_002_00:13:0:47}	fuzzy		e076.s@286
+h:ef4191eda387969bf1ff	⑪\x00{068_002_00:19:0:21}	fuzzy		e089.s@462
+h:950ff2a8c38e18ac39ff	Ice Salamander	fuzzy		e090.p5@1664
+h:303883307983666fae06	@pc	fuzzy		e081.s@8a
+h:f2dee2e28f2a4728c93c	@pc	fuzzy		e081.s@296
+h:2b352dd698ee7714c3c8	@adapt {062_002_00_en_xbox:6:0:182}⑨{062_002_00_en_xbox:6:186:20}see\nthe online manual.⑨You can open the manual\nwith 'SELECT'.	fuzzy	PSX manual = online manual via SELECT	e081.s@466
+h:78c2d0945f80506bdbd2	@adapt {062_002_00_en_xbox:12:0:260}-pad Dow{062_002_00_en_xbox:12:269:43}	fuzzy		e081.s@700
+h:41e20ffd8be8c09ac6b7	@adapt {062_002_00_en_xbox:14:0:357}-pad Dow{062_002_00_en_xbox:14:366:31}	fuzzy		e081.s@858
+h:496833a6ec157b80bc46	@adapt {062_002_00_en_xbox:18:0:194}-pad Dow{062_002_00_en_xbox:18:203:25}	fuzzy		e081.s@a30
+h:3a05579adcb301dfb825	@adapt ⑮\x05{062_002_00_en_xbox:23:0:292}	fuzzy	the 'press down twice' tail is separate runs in the PSX script (e081.s@d9a..)	e081.s@c74
+h:f285b15d596b752e2e0a	{062_002_00_en_xbox:23:292:21}-pad Down' 	new		e081.s@d9a
+h:572c1204d9109940d741	twice 	new		e081.s@dba
+h:5ba83884e179a6164ff4	to enter\n{062_002_00_en_xbox:18:215:12}	new		e081.s@dbe
+h:b7621fcb22b6edd4402f	⑪\x05	new		e081.s@dde
+h:a5ac174f4488cb545b37	@adapt \x0F\x05'SELECT{062_002_00_en_xbox:32:11:27}1{062_002_00_en_xbox:32:39:42}	fuzzy		e081.s@ed2
+h:5fb70ffc8bb730125325	'Triangle Button' views the map.\n'L1 Button' switches the Toll\ndisplay to HP and ST.	new		e081.s@f36
+h:8f64d6fe618602cc0210	@pc	fuzzy		e081.s@f9e
+h:fa84cd223b5f89019b70	@adapt 'SELECT{062_002_00_en_xbox:38:3:69}1{062_002_00_en_xbox:38:73:65}	fuzzy		e081.s@1024
+h:9c2486f6939112cd45d0	@adapt {069_037_05:22:0:39}given to one of the Cepters.	fuzzy		e090.p14@79d
+h:8eb3e098d19bf1e337dc	@adapt For 2{069_037_05:68:5:13}{069_037_05:48:17:36}	fuzzy		e090.p14@ac7
+h:797f71182e13d59625ed	{069_037_05:58:0:17}a random\nAREA take damage equal\nto 10% of MHP.	fuzzy		e090.p14@e33
+h:a6c567e9775ad185314e	@adapt \uff61{069_037_05:50:14:14}{069_037_05:28:39:14}take 20% MHP damage.	fuzzy		e090.p14@1025
+h:ad0552526204baff12bd	@adapt \uff64{069_037_05:50:14:14}{069_037_05:28:39:14}take 20% MHP damage.	fuzzy		e090.p14@1089
+h:36764e3dfe0d9c0ea0b6	@adapt \uff63{069_037_05:50:14:14}{069_037_05:28:39:14}take 20% MHP damage.	fuzzy		e090.p14@10ed
+h:8dc8965dd2cbd6ddab47	@adapt \uff62{069_037_05:50:14:14}{069_037_05:28:39:14}take 20% MHP damage.	fuzzy		e090.p14@1151
+h:3d4aef3817845c50364a	@adapt {069_037_05:90:0:38}MHP damage.	fuzzy		e090.p14@11b5
+h:b01c713c27b015d35a1e	@adapt {069_037_05:110:0:28}until{069_037_05:36:31:16}	fuzzy		e090.p14@14eb
+h:3b11bcbc4870021c6ec2	@pc	fuzzy		e090.p14@159d
+h:5cbbfeed58b627b36268	@adapt You gain 50G.	fuzzy		e090.p14@1835
+h:9a6b2745c79e702ab132	You gain Rank x100G.	fuzzy		e090.p14@1855
+h:2684eaaf6312d0eb35aa	@pc	fuzzy		e090.p14@1889
+h:e4b79bd9b6b429b5b13f	Spell Break	fuzzy		e090.p14@18b0
+h:0d9c21914040d08e7c83	A monster\nscholar. His\nknowledge of\nCreatures rivals\nthat of the\ngods.	new	card text box: <=14 chars/line, 6 lines (PC style)	card031.desc
+h:e6a94214f5ac513dcb9e	Gets{002_08:170:3:12}{003_001-361:1053:14:12}f any\nElement	new		card032.ability
+h:d1bd0195fb4bd1346ff9	A horned\nchameleon. It\ninstantly changes\ncolor and blends\ninto any\nsurroundings.	new		card032.desc
+h:c333a9023490422cfd61	@pc	fuzzy		card035.desc
+h:7b278ab90abf1f0a4899	{003_001-361:307:12:15}\uff68\uff69(60%) /\nDestroyed at\nBattle End	new		card038.ability
+h:e8f91daa05d0204eb0a3	A bandicoot.\nWhen the parent\nis attacked, the\nyoung in its\npouch strike\nback.	new		card061.desc
+h:417c598a38acd4575621	@pc	fuzzy		card069.desc
+h:c3fa846e942ffc859117	{003_001-361:307:0:14} Battle: HP+20	new		card075.ability
+h:362f0bcecfc546772583	{003_001-361:220:0:26}spell. What you\ncan see is only\na small part\nof it.	new		card075.desc
+h:4dd6be8ed49f1257463f	@pc	fuzzy		card091.desc
+h:ff000610ed3d189bf770	{003_001-361:134:0:12}On defending a\nLand: Bind Foe\n{003_001-361:273:21:19}	new		card092.ability
+h:96fe499db32f1c75b835	{003_001-361:122:0:15}{003_001-361:116:13:18}1 Card in\nUser's Hand	new		card099.ability
+h:9362eb95206c707cade6	{003_001-361:56:0:13}.\nIt is so huge\nthat even a small\nmove can harm\nits own user.	new		card099.desc
+h:4ad273ad75b2b39dbf59	{003_001-361:134:0:12}Regenerate	new		card118.ability
+h:b7bfdb74a8f53e45eff4	A giant colony\nof green mold.\nWhen part is\nattacked, it\nrepairs itself\nat once.	new		card118.desc
+h:c874de11d52f76fde6b2	{003_001-361:122:0:15}{003_001-361:95:0:13}\uff6b	new		card123.ability
+h:761cf2106d1e09dca79b	@pc	fuzzy		card127.desc
+h:5b2e31f6587cb1df6ec3	@pc	fuzzy		card146.desc
+h:243408361083343dac1b	@pc	fuzzy		card154.desc
+h:f0b11ddef23df7772ac9	@pc	fuzzy		card160.desc
+h:5667a4b03f3410a43dd2	{003_001-361:384:0:25}	new		card169.ability
+h:92ebc35d4bfe301488a8	A two-headed\nbeast. Usually\ngentle, but when\ncornered it\nattacks with\nboth heads.	new		card170.desc
+h:920371fcefc12943014d	@pc	fuzzy		card171.desc
+h:08ee49f5fdacbf39bcfa	A silver plow.\nLand tilled with\nit increases in{062_002_00_en_xbox:18:160:13}	new		card205.desc
+h:2724f7e2513c8ac93814	ST+60 /\nUs{062_002_00_en_xbox:14:375:12}is\ndestroyed at\nBattle End	new		card215.ability
+h:8df78c0cd4dc4615dd7e	Alchemist's\ninvention. Packed\nwith volatile\nstuff that blows\nup at a spark.\nThe user is hurt\ntoo.	new	7 lines (JP desc is long): check box	card215.desc
+h:4c67fee471faffe2ff85	{003_001-361:122:0:16}T+50	new		card247.ability
+h:9063faade6810625cdec	Neutralize all\nattacks /\nLose Damage x2 {003_001-361:90:14:17}	new		card250.ability
+h:2c4587b688f6a48f0c98	@pc	fuzzy		card253.desc
+h:acaa15d7c9fb67dc0897	@pc	fuzzy		card257.desc
+h:c7617ec093450f72a235	HP + Foe's Hand\nx10	new		card258.ability
+h:953b4dd3a8f85b021e60	A mujina mask.\nYou gain a part\nof{070_00:27:171:13}\nthe mujina that\ndisguises itself\nas others.	new		card258.desc
+h:f2dbc39f1c232b613b3b	{003_001-361:848:0:16}cannot get{003_001-361:240:21:12}{003_001-361:824:40:15}	new		card275.ability
+h:6dee121d33f3a1651b2e	Anti-spirit force.\nSevers the bond\nof {003_001-361:539:42:12}\nso{071_00_en_xbox:47:58:13}an't use the\nLand.	new		card275.desc
+h:7968d7587ab916208641	@adapt {003_001-361:822:0:43}the t{003_001-361:821:20:12}'s book.	fuzzy		card278.desc
+h:4a2ef0b0da63a90b930a	{003_001-361:240:0:12} to\n{003_001-361:929:0:12}'s\nMP: Symbols\nheld x5	new		card290.ability
+h:5ce50b20714e05d94f5c	Corruption.\nFalse faith\ninvites the wrath\nof the gods.	new		card290.desc
+h:3032e55824b9e345a789	Break 1 Card i{003_001-361:950:14:15}'s\nHand /\nTarget gains 150G	new		card298.ability
+h:a7d6fdb6f77996b7f15e	Squeeze. Forces\nthe magic out of\na Card. A Card\nthat loses its\nmagic crumbles\nto dust.	new		card298.desc
+h:b729a8b00e60c50650bc	@pc	fuzzy		card303.desc
+h:22d8ff9e7b787568b615	@pc	fuzzy		card305.desc
+h:00ed7fbfe22079b9cc24	{002_08:310:0:12}gain\nRank x Laps x30{003_001-361:866:38:12}	new		card321.ability
+h:3b4728d23a9bcd2bc872	{003_001-361:941:13:14}can't be a Spell\ntarget\n(6 Rounds)	new		card322.ability
+h:e4e9f51264689bf498af	@pc	fuzzy		card322.desc
+h:389eafde0b70b62e149a	@pc	new		card323.ability
+h:5c3a8fc49cc4a50d7dc1	{003_001-361:848:0:16}MHP+20 /\n{003_001-361:978:0:15}{003_001-361:824:41:14}	new		card347.ability
+h:670f48d4faa5e0942e3b	{069_037_05:1:0:17}{069_037_05:112:29:13}s at\n50% cost but\nno Spells\n({002_08:181:0:12})	new		card350.ability
+h:0eccb818459519fbe257	Life force.\nSuppressing{003_001-361:1057:25:14}destroy\ngrants immense\npower to create.	new		card350.desc
+h:755317511e086d41f252	Restore{003_001-361:821:18:14}'s Book\nto its starting\nstate	new		card354.ability
+h:c99bb0bf86c89ec5e337	Revival. Culdra,\nGod of Time,\nbrings back lost\nCards and resets\nthe Book to its\npre-battle state.	new		card354.desc
+h:214db5cd8178f75819f8	@adapt {071_00_en_xbox:15:0:278}L{071_00_en_xbox:15:279:29}L{071_00_en_xbox:15:309:52}	fuzzy		e096.s@245
+h:c3201ab8de65e05db72a	@pc	fuzzy		e096.s@3c6
+h:462d112521e30cb8792e	⑪\x05{071_00_en_xbox:11:0:32} forward\n{071_00_en_xbox:11:41:21}\uff8b\uff88 Button⑤{071_00_en_xbox:11:75:12}	fuzzy		e096.s@593
+h:1aec0415d3f2e3dc2b51	@adapt {071_00_en_xbox:17:0:97}usabl{071_00_en_xbox:47:131:17}\n{071_00_en_xbox:17:107:14}D-pad ←→⑤: {071_00_en_xbox:17:134:16}\uff8b\uff88 Button⑥: {071_00_en_xbox:17:164:12}	fuzzy		e096.s@616
+h:2988d77d28c0e37ee920	D-pad ↑⑥{071_00_en_xbox:13:236:12}	new		e096.s@70c
+h:24ebecd84bbcccaf6206	@adapt {071_00_en_xbox:39:0:279}	fuzzy		e096.s@786
+h:72c1658369f302a9d5a7	⑪\x05D-pad ↓{071_00_en_xbox:39:312:15}	new		e096.s@8d6
+h:07b13f0f38a4b1d113b8	@adapt {071_00_en_xbox:45:0:153}	fuzzy		e096.s@903
+h:db360ba9080d19e2a9fb	⑪\x05{071_00_en_xbox:41:0:18}	new		e096.s@9c3
+h:cf398e17298df4ed0a37	{071_00_en_xbox:41:52:27} and more{071_00_en_xbox:41:105:23} in\n{071_00_en_xbox:47:136:14}D-pad ↓{071_00_en_xbox:13:260:14}	fuzzy		e096.s@9e6
+h:1646202701843d52f6ec	@adapt {071_00_en_xbox:4:0:131}D-pad ←→⑤: {071_00_en_xbox:4:144:13}\uff8b\uff88 Button⑥:  Buy Card	fuzzy		e096.s@a80
+h:a0f51138684f88e079bf	@adapt {071_00_en_xbox:6:0:72}D-pad ←→⑤: {071_00_en_xbox:6:85:13}D-pad ↑↓⑥: {071_00_en_xbox:6:111:16}\uff8b\uff88 Button⑥: {071_00_en_xbox:6:141:28}D-pad⑤{071_00_en_xbox:6:180:13}\uff8b\uff88 Button⑥{071_00_en_xbox:6:206:14}\uff89 Button⑥: Cancel	fuzzy		e096.s@b63
+h:6b0f48005ba7165cfec6	@adapt {071_00_en_xbox:2:0:39}gods' oracle.	fuzzy		e096.s@c77
+h:071b8faf872375fa2ea4	@adapt {071_00_en_xbox:47:0:150}Dar{062_002_00_en_xbox:46:151:14}{071_00_en_xbox:47:169:92}	fuzzy		e096.s@d6b
+h:2d91619d5479e8666c72	⑪\x05D-pad ←→⑤{071_00_en_xbox:4:143:14}\uff8b\uff88 Button⑥{071_00_en_xbox:49:39:15}D-pad ↑⑥{071_00_en_xbox:49:66:12}D-pad ↓⑥{071_00_en_xbox:13:260:14}\x12⑩	new		e096.s@eaa
+h:72f29c9603bfdd0283dc	⑪\x05{071_00_en_xbox:51:0:26}{071_00_en_xbox:17:26:35}{071_00_en_xbox:51:71:38} Level up\n{071_00_en_xbox:51:119:22} or Move/\n{071_00_en_xbox:51:150:15}	new		e096.s@f27
+h:11bd630119bc847116df	⑪\x05D-pad ←→⑤{071_00_en_xbox:17:133:17}\uff8b\uff88 Button⑥{071_00_en_xbox:17:163:14}D-pad ↑⑥{071_00_en_xbox:39:312:15}	new		e096.s@102e
+h:5661859d7b9b522381b8	⑪\x05D-pad ←→⑤{071_00_en_xbox:17:133:17}\uff8b\uff88 Button⑥{071_00_en_xbox:17:163:13}	new		e096.s@1088
+h:028e258f6ad0f3ce275d	@adapt {071_00_en_xbox:54:0:59}D-pad ←→⑤: {071_00_en_xbox:17:134:16}\uff8b\uff88 Button⑥: {071_00_en_xbox:17:164:12}	fuzzy		e096.s@10cb
+h:76b1dbd74047bbf2e3bd	@adapt {071_00_en_xbox:29:0:93}D-pad ↑↓⑤: {071_00_en_xbox:17:134:16}\uff8b\uff88 Button⑥:  Confirm	fuzzy		e096.s@1143
+h:71ae466426ac2f53aee4	@adapt {071_00_en_xbox:31:0:300}D-pad ↑↓⑤: {071_00_en_xbox:31:313:14}\uff8b\uff88 Button⑥: Confirm	fuzzy		e096.s@11e5
+h:469083350e1aab46cb79	@adapt {071_00_en_xbox:33:0:107}D-pad ↑↓⑤{071_00_en_xbox:6:110:17}\uff8b\uff88 Button⑥: Confirm	fuzzy		e096.s@130b
+h:1a9615e4f398f3244271	@adapt {071_00_en_xbox:58:0:178}to select destination\n\uff8b\uff88 Button: Confirm	fuzzy		e096.s@1392
+h:38ceca82a3470ca80896	@pc	fuzzy		e096.s@1450
+h:106b16da13c77c9b1357	@adapt {071_00_en_xbox:60:0:142}matching Button:\n(□, ×, ○, △, L1, or R1{071_00_en_xbox:60:190:30}START Button.⑨D-pad ↑: View Hand	fuzzy		e096.s@14ec
+h:4cba473775154688fcfc	@adapt {071_00_en_xbox:21:0:102}△{071_00_en_xbox:21:104:19}	fuzzy		e096.s@162f
+h:a8b5cb67c6420ec8a8d2	@adapt {071_00_en_xbox:62:0:39}D-pad⑤{071_00_en_xbox:62:53:14}\uff8b\uff89\uff88 Button⑥: Back	fuzzy		e096.s@16b0
+h:5646b83c5501b3ab1452	@adapt {071_00_en_xbox:23:0:63}D-pad ↑↓⑤{071_00_en_xbox:23:75:16}\uff8b\uff88 Button⑥: Confirm	fuzzy		e096.s@174b
+h:a466d6a6658419b02f0d	@adapt {071_00_en_xbox:25:0:238}D-pad ↑↓⑤{071_00_en_xbox:25:250:14}D-pad ←→⑥{071_00_en_xbox:25:276:13}\uff8b\uff88 Button⑥: Confirm	fuzzy		e096.s@17c1
+h:ffa1f92d8f47cd90328c	@pc	fuzzy		e096.s@1919
+h:d6869e432d1122ebc4bf	@pc	fuzzy		e095@b5b
+h:57f44eaad074acf02740	@pc	fuzzy		e095@1130
+h:69713719a889128d9196	@pc	fuzzy		e095@1cbd
+h:85c618f134a75373153d	@pc	fuzzy		e095@1fa7
+h:546726685ed5774d6978	@pc	fuzzy		e095@2940
+h:15d6b62a5c3ef2da52f6	@pc	fuzzy		e095@37dc
+h:e05adea4adf6bc0a51cc	@pc	fuzzy		e095@3af2
+h:9278ac2f2c281a160f55	@pc	fuzzy		e095@45c2
+h:1be0a19a3e27b4b5dfb5	@pc	fuzzy		e095@5a13
+h:b1cc6adad695025a4ca8	@pc	fuzzy		e095@5ef8
+h:b1ad9a2d1946ed77d8e1	@pc	fuzzy		e095@b5b
+h:bc1184c0b82f1a4ca3f9	@pc	fuzzy		e095@2940
+h:9c6d6f7c7d3989936bf0	@adapt {070_00:3:0:479}⑨⑩\x00Oh, I almost forgot.⑨If any of the Cards you obtained\nlook useful,⑨you might 'Edit Book' and\nswap some Cards in.⑨'Edit Book' can be done just\nbefore you enter a battle area.	fuzzy	PSX-added paragraph	e095@765
+h:61417e49e0afc118bc62	⑪\x05◆Game Objective\nGathe{062_002_00_en_xbox:50:3:20}at or\nabove the Goal and be the first\nto{060_002_00:32:27:15}Castle to win.⑨◆Rais{062_002_00_en_xbox:6:123:21}\n1. Pass all Forts and{068_002_00:29:40:15}Castle to receive\na Bonus{069_037_05:62:12:15}.⑨◆Rais{062_002_00_en_xbox:6:123:21}\n\n2. Acquire many Lands: Land\nValue rises, and so does\n{062_002_00_en_xbox:6:127:19}◆Rais{062_002_00_en_xbox:6:123:21}\n\n3. When a foe Cepter stops on\nyour Land, you tak{069_037_05:108:30:13}.⑨◆Basic Controls\nD-pad ←→⑤{071_00_en_xbox:4:143:14}D-pad ↑↓⑥: Switch Mode⑨\uff8b\uff88 Button⑥: Confirm\n\uff89 Button⑥: Cancel\n\uff8a Button⑥: Map Mode⑨L1 Button⑥: Toggle Toll/HP/ST display\nR1 Button⑥: Info function\nSELECT⑥: Help function	new		e096.s@34
+h:d6dc55d0812dc9a28623	⑪\x05{071_00_en_xbox:13:0:157}D-pad ↑ {071_00_en_xbox:13:158:15}D-pad ←→⑤{071_00_en_xbox:4:143:14}\uff8b\uff88 Button⑥{071_00_en_xbox:13:212:12}D-pad ↑⑥{071_00_en_xbox:13:236:12}	new		e096.s@45d
+h:5dc46b9d42bd4456887f	D-pad ↓⑥{071_00_en_xbox:13:260:14}	new		e096.s@575
+h:eba1382e09b946300220	D-pad ↓⑥{071_00_en_xbox:11:99:12}	new		e096.s@5fa
+h:659e5fffe4206cfb6c42	D-pad ↑⑥{071_00_en_xbox:11:99:12}	new		e096.s@6f2
+h:e0a6f32e781afaf7131b	%dG%s	fuzzy		e000@9d8
+h:e1257ce1da842acf5f14	%s 	new		e000@d40
+h:ff12e08632dcc8795baf	%s %s②%zdG	new		e000@19b4
+h:833337d7099c71b6f063	PS New	new		e000@4be30
+h:2c48a013ab083dae4048	Mimic	new		e000@4c25a
+h:6ba575f288c26d55f51f	\u4ff3③\x80	new	noise: kept JP	e000@4dc90
+h:d6e3b9ac5a276429d7c1	{002_08:88:0:12}sort order	new		e001@41c
+h:c9803b809c73591a36b5	Apply to Book	new		e001@9c8
+h:d6107b0b7c272dab4fd4	Can't apply: max 50 cards	fuzzy		e001@9d8
+h:654f8a1968660f87c6d4	Apply\n	new		e001@a24
+h:3a41d10dad1093efa61a	③Use Controller Port %s?\n③	new		e001@d08
+h:85c93240efbf378d1bf4	\u8201⑬\x80	new	noise: kept JP	e001@1370c
+h:c3522e40e7c22c7b25ab	\②⑬\x80@②⑬\x80③⑳⑳⑳ New Book ⑳⑳⑳	fuzzy		e001@13754
+h:b66037b5522d9cacac64	\u9436②\x80	new	noise: kept JP	e000@331e8
+h:9bf92a482284c28a455b	{001_08_en_xbox:60:0:16}	fuzzy		e001@96c
+h:a2cc71bdaff7a5274ca5	\u300c\u7d42\u300d/START: OK \uff89: Delete \uff8a: Back	new		e001@136d0
