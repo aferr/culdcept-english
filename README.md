@@ -76,7 +76,8 @@ If the output differs, check the two input hashes first.
 
 Both:
 
-- Movie text is Japanese (opening, story prologue, captions, staff roll). Name entry uses the kana grid.
+- Name entry keeps the original Japanese character grid. Scroll down past the kana to reach the English letters.
+- Movie text is Japanese (opening, story prologue, captions, staff roll).
 - Manual pages are re-lettered bitmaps. A few small captions inside screenshots stay Japanese.
 
 Saturn:
