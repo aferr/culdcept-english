@@ -5,7 +5,7 @@ Builds an English disc image of either
 - **Saturn**: Culdcept (Japan) (Rev A), or
 - **PlayStation**: Culdcept Expansion (Japan)
 
-from your own disc image and your own install of Culdcept The First (Windows). The English text is read
+from your own disc image and your own copy of Culdcept The First (Windows, Steam launch build, see below). The English text is read
 from the PC version's `CSV/en` and `CSV/jp` folders at build time.
 
 ## Notice
@@ -17,7 +17,7 @@ trademarks of their respective owners.
 The repository contains no game data, text or art. The English images are
 stored only as differences against the originals on your disc
 (`*/assets/deltas`), and the English adapted from Culdcept The First is stored
-as references into your own install. Both are useless without your copies of
+as references into your own copy. Both are useless without your copies of
 the games. To use it you need your own legally obtained copy of the game disc
 and of Culdcept The First. Do not distribute patched images.
 
@@ -27,11 +27,33 @@ and of Culdcept The First. Do not distribute patched images.
 |---|---|
 | Saturn Rev A cue + 4 bins, Track 1 MODE1/2352 | Track 1 sha1 `82003c2bf26d23f8824f8934ce5ca9ae403f0043`, 273,264,768 bytes |
 | PlayStation cue + 1 bin, MODE2/2352 | bin sha1 `f00cd612247e743231b1677c18a03cb1819f47fd` |
-| Culdcept The First install (25 CSVs) | set hash `1ac0cef855ae9f93fda067ebadd111d86dbb93c9ae9b281844fff123f837da31` |
+| Culdcept The First launch build (25 CSVs) | set hash `1ac0cef855ae9f93fda067ebadd111d86dbb93c9ae9b281844fff123f837da31` |
 
 The build prints both input hashes first and warns if they differ. The set hash
 is the sha256 of the lines `name.csv:sha256(utf8 content)\n`, sorted by name,
 over the 25 CSVs (decoded from cp932).
+
+## Which Culdcept The First build
+
+The builder needs the launch build (Jul 30, 2026; Steam app 3825600, depot 3825601, manifest
+`6780721950993767434`). The Aug 2026 update (Steam build 24729591) stores the CSV text encrypted. The builder
+cannot read it and stops with a message. If you own the game on Steam you can still download the launch
+build:
+
+- Steam client: open `steam://open/console` and run
+
+      download_depot 3825600 3825601 6780721950993767434
+
+  The files land in `<Steam>/steamapps/content/app_3825600/depot_3825601/`, typically
+  `C:\Program Files (x86)\Steam\steamapps\content\...` on Windows and
+  `~/.local/share/Steam/ubuntu12_32/steamapps/content/...` on Linux.
+- [DepotDownloader](https://github.com/SteamRE/DepotDownloader) (open source):
+
+      DepotDownloader -app 3825600 -depot 3825601 -manifest 6780721950993767434 -qr -dir <dir>
+
+  `-qr` logs in by scanning a QR code with the Steam mobile app.
+
+Pass that folder as `--pc-dir`. The build prints the set hash of the PC CSVs; it should match the table above.
 
 ## Requirements
 
@@ -107,6 +129,6 @@ or any image built from them.
 
 ## Credits
 
-English text: Culdcept The First (Windows), read from your install. Saturn and
+English text: Culdcept The First (Windows), read from your copy. Saturn and
 PlayStation patching, PlayStation-only translations, image and manual
 re-lettering: Andrew Ferraiuolo.

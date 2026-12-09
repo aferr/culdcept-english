@@ -18,12 +18,25 @@ EXPECTED_SET_HASH = '1ac0cef855ae9f93fda067ebadd111d86dbb93c9ae9b281844fff123f83
 _REF = re.compile(r'\{([^{}:]+):(\d+):(\d+):(\d+)\}|\{\{|\}\}')
 
 
+def _decode(data, path):
+    try:
+        return data.decode('cp932')
+    except UnicodeDecodeError:
+        pass
+    # encrypted CSV (Steam update of Aug 2026): 2048-byte header, 0x0800 at offset 256
+    if len(data) > 2048 and int.from_bytes(data[256:258], 'little') == 2048:
+        raise SystemExit(f'{path} is encrypted. The Steam update of Aug 2026 stores the text encrypted, '
+                         'which this builder cannot read. Use the Jul 30, 2026 launch build of Culdcept '
+                         'The First instead (see "Which Culdcept The First build" in the README).')
+    raise SystemExit(f'{path}: not cp932 text')
+
+
 class PCText:
     def __init__(self, pc_dir):
         self.files = {}           # 'name.csv' -> decoded text (en/ first, then jp/, like a merged folder)
         for sub in ('en', 'jp'):
             for fn in sorted(glob.glob(os.path.join(pc_dir, 'CSV', sub, '*.csv'))):
-                self.files[os.path.basename(fn)] = open(fn, 'rb').read().decode('cp932')
+                self.files[os.path.basename(fn)] = _decode(open(fn, 'rb').read(), fn)
         if not self.files:
             raise SystemExit(f'no CSV files found under {pc_dir}/CSV/en and CSV/jp')
         self._records = {}
